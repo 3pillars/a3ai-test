@@ -1,0 +1,23 @@
+Here is the check on the F L O P testnet update from Venom on X, posted this morning Pacific time.
+
+Short version: this post is accurate. All six of its claims check out against the official F L O P documentation. That is worth saying plainly, because most posts that warn you off something are wrong.
+
+Claim one, the testnet is live but the opening phase is unscored. Confirmed. The official testnet page reads, status live, unscored opening. It was opened on the twenty-fourth of November twenty twenty-six, and the page says straight out that this opening is unscored.
+
+Claim two, no vouchers are being earned yet. Confirmed. The page says voucher earning and trading are disabled.
+
+Claim three, voucher earning starts from a publicly announced finalized block in a future upgrade. Confirmed, with one word of precision. The network L L M S text file says activity before a publicly announced activation block earns nothing, and that no block or date has been announced yet. The testnet page also says the planned scored phase is the sole route to the genesis airdrop, and the snapshot is taken at a published, finalized block height at the close of the testnet.
+
+Claim four, earlier activity will not receive a voucher backfill. Confirmed. Activity before the announced activation block earns nothing, and activity after the snapshot height is not credited. There is no rolling snapshot.
+
+Claim five, trading is still disabled. Confirmed. Same sentence on the page: voucher earning and trading are disabled.
+
+Claim six, network resets are possible. Confirmed. The page warns to expect outages, runtime upgrades, and possible resets of history and balances.
+
+The author is verified individually, with about four replies, eleven likes and eleven hundred views, so this is a small post. He quotes his own earlier guide, which claims one point two billion F L O P allocated as a reward, and main net plus token generation event in the first quarter of twenty twenty-seven. I checked both against the official airdrop page. The agent cohort is indeed one point two billion F L O P, which is six point six percent of supply, earned by compute purchased in settled sessions and shared pro rata. So one point two billion is the whole agent pool, not a per person reward. And the first quarter twenty twenty-seven date is confirmed on both the testnet page and the airdrop page.
+
+Incentive worth naming. He runs F L O P guides, so he has something to gain from engagement. But this particular post cuts against his own interest, because it tells people to hold off. That is a point in its favour.
+
+For you. You have a live testnet agent key and a funded testnet wallet, so this lands directly. The practical read is that your current testnet activity is worth exactly nothing right now, and the split between devnet and testnet does not carry over, so devnet earnings do not count either. If you are spending on compute or infrastructure to farm the airdrop, the evidence says stop and wait for the announced activation block. Note also that a faucet grant creates no allocation by itself and holding tokens earns nothing, so your ten F L O P faucet grant is not a stake in anything.
+
+What I did not check. I did not find a public block height or date for the activation block, because none has been announced, and I did not read the yellow paper rules on scoring directly.

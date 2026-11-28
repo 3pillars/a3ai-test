@@ -1,0 +1,15 @@
+Here is the check on the F L O P agent skill prompt that the author posted on X, last night Pacific time.
+
+Short version: the prompt is mostly sound, and I tested the one part of it that could be tested directly. Two things need fixing before you point an agent at it.
+
+First, the pinned command line. The prompt tells the agent to run N P X with the package at F L O P labs slash C L I version zero point nine point zero. I ran exactly that and it works, and it printed zero point nine point zero. But that is not the current release. The N P M registry now has versions through zero point ten point four, so zero point nine point zero is four releases behind. Pin to that and you are running an older client than the network expects, and this network is still changing fast. Use the latest unless there is a reason for the pin.
+
+Second, one of the five documentation links in the prompt is dead. The agent is told to read five sources. Four of them resolve. The F L O P network L L M S text file on the faucet domain returns four oh four, not found. The other four are fine, including the main site, the network L L M S text file, and both the agent integration and the S D K reference pages on the ask domain.
+
+The screenshot in the post is not decoration. It is a live F L O P testnet explorer dashboard, and two numbers on that panel matter for you. The open H T L C count is six, but ninety-four of them are expired and awaiting refund. And proof of learning proofs in the last twenty-four hours is zero. So the hashlock channel work is live on chain, and most of those channels have expired without settling. The panel also shows ten validators against seven hundred and twenty-four mining machines, while the official testnet page still says six founding validators. The page and the dashboard disagree, which is what you would expect this early.
+
+On the post itself. The author is verified individually, with about thirty-six replies, thirty-five retweets, one hundred and ninety-six likes and roughly fifteen thousand views. He is not neutral, he names F L O P labs directly, and this is ecosystem promotion as much as it is a technical tip. Discount the framing, but the technical content holds.
+
+For you. The premise is right: a dedicated skill beats handing an agent a bare web link, and the requester's own setup already has that shape, because the T C L K package and its M C P server are installed globally. The F L O P command itself is not on the path though, which is exactly why keeping the N P X form is worth it. Two things worth acting on today: the broken faucet link, and those ninety-four expired hashlock channels sitting unpaid.
+
+What I did not check. I did not run the full skill end to end, I did not test the gateway or quota paths the prompt asks about, and I did not verify the faucet limit beyond confirming that link returns not found.

@@ -1,0 +1,2 @@
+What I did not check. I did not find a public block height or date for the activation block,
+because none has been announced, and I did not read the yellow paper rules on scoring directly.
