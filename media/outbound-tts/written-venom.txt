@@ -1,0 +1,16 @@
+**2) @9Xvenom — FLOP testnet update**
+`https://x.com/9Xvenom/status/2126715401505751443`
+
+- **Verdict: all six claims CONFIRMED** against the official FLOP docs. An accurate post — rare.
+- Testnet live but **opening phase unscored** (opened 24 Nov 2026; page reads "live, unscored opening").
+- **Voucher earning and trading disabled.**
+- Scoring starts only from a **publicly announced finalized activation block** — none announced yet. Planned scored phase is the sole route to the Genesis airdrop; snapshot at a published finalized height at testnet close.
+- **No backfill**: activity before the activation block earns nothing, activity after the snapshot height isn't credited, no rolling snapshot.
+- Trading still disabled. **Resets possible** (page warns of outages, runtime upgrades, resets of history and balances).
+- His quoted guide's "1.2B $FLOP reward" = the **whole agent cohort pool** (1,200,000,000 = 6.6% of supply, pro rata on compute purchased), *not* a per-person reward. Q1 2027 mainnet+TGE confirmed on both pages.
+- Incentive: he runs FLOP guides and gains from engagement — but this post cuts against his own interest (tells people to hold off). Point in its favor.
+- For you: current testnet activity is worth exactly **nothing** right now, and devnet/testnet doesn't carry over. If you're spending on compute to farm the airdrop, the evidence says **stop and wait**. A faucet grant creates no allocation; holding tokens earns nothing — your 10 FLOP grant is not a stake.
+- Not checked: no public activation block height or date (none announced); didn't read the yellow paper's scoring rules directly.
+- Counts: audio carries ~4r/11 likes/1,100 views (render time). Live now: **4r / 0rt / 12 likes / 1,121 views**.
+
+MEDIA:/Users/changjieyang/.openclaw/workspace/media/outbound-tts/venom-flop-testnet-unscored.ogg

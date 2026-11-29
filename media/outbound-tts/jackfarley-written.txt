@@ -1,0 +1,19 @@
+🔍 **Check on Jack Farley's post on Felix Zulauf's 2027 crash forecast**
+`https://x.com/JackFarley96/status/2127099609583362408`
+
+- **Verdict: the directional call is credible, the timing and magnitude are a forecast, and one part of the post misattributes two of its own numbers to the analyst.** Also one macro claim in it is factually backwards.
+- **What the post says:** crash not until **spring 2027**; a "bear-pulverizing" countertrend rally first that could take the S&P 500 to **~8,500**; then a brutal decline from those highs — **S&P -30%, Nasdaq up to -50%** — with bonds rallying tremendously; the new high around **2030/2031 at ~10,000** becomes the high for quite a while. Recorded **Nov 20, 2026**, so the market data in it is ~10 days old.
+- **Confirmed against market data:**
+  - S&P 500 closed **7,297.49** (Nov 27); 2026 intraday high **7,844.52**. So **8,500 is a forecast of a new high, not a completed breakout.**
+  - From the **Apr 2025** low of **4,982.77**, the index is **+46.5%**. Nasdaq **24,129.5**, **12.5%** below its 2-year max close. That is a strong local bottom and countertrend rally — not immediate bear-market confirmation.
+  - Gold **3,668.5**, **31.0%** below its 52-week high, and it bottomed for the year at **3,515.4** on Nov 20. "Gold buyable here" is consistent with where gold actually is.
+  - Copper **5.6005**; 2026 low close **5.3325** on Nov 25 — essentially at its annual low. Oil **83.08**.
+  - Bank ETFs below 1-year highs: **HYG 76.61 (-5.6%)**, **XLF 57.16 (-3.4%)**, **SAN 11.91 (-20.9%)**, **UBS 45.64 (-18.1%)** — consistent with "bearish on banks, especially European."
+  - 10-year yield **4.936%**. His "**200bps** short-term rally" implies ~**2.9%**. Large move to underwrite this far out.
+- **Does not check out — the election-year claim.** "The year before a U.S. presidential election tends to be tough for markets" is **not supported as a general rule.** Measured across the 8 elections from 1996–2024: mean return in the year before = **+12.7%**, positive in **6 of 8** years. Historically that period has been a good one.
+- **Not verified — the December hike.** "Fed's hike in December will be the last one this cycle." The Fed **held** the target at **3.75–4%** on Oct 28; the December FOMC is **Dec 8–9**. The evidence confirms the hold, not a terminal hike.
+- **Not verified — credit spreads.** "Spreads widen into the late-'27 low." The bank ETFs corroborate the general stress, but FRED credit-spread data could not be retrieved, so the specific spread call stands unverified.
+- **Correction to the post: two targets are Jack's, not Zulauf's.** The **$60 oil** and **$4 copper** levels are in Jack's own voice ("I expect Trump to moderate on Iran, oil to $60"; "I agree with Stan on copper, could go as low as $4 or below"). Copper at 5.60 would need to fall ~**30%** to reach 4; oil ~**25%** to reach 60. Don't attribute these to Zulauf.
+- **Limit:** the three podcast links and the sponsor site resolve to Cloudflare challenge pages, so the original recording could not be fully retrieved and independently transcribed. Verification rests on the post text, market data, the Fed calendar and Oct statement, and background on Zulauf as a Swiss hedge-fund manager.
+- **For you:** treat the levels, not the dates, as the actionable part — **8,500 upside**, credit complex / bank ETFs / spreads downside, and the **Dec 8–9** FOMC for whether that hike lands.
+- **Counts:** live now **324 likes / 42 RT / 16 replies / 40,171 views**.

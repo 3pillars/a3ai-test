@@ -1,0 +1,13 @@
+**1) @0xZackBh — FLOP agent skill prompt**
+`https://x.com/0xZackBh/status/2126544441045635205`
+
+- **Verdict: mostly sound, two things need fixing before you point an agent at it.**
+- Pinned CLI: `@flop-labs/cli@0.9.0` runs and prints 0.9.0 — but npm latest is **0.10.4**, so the pin is 4 releases behind. Use latest unless there's a reason to pin.
+- One of the five doc links is dead: `https://faucet.flop.network/llms.txt` → **404**. The other four resolve (main site, network llms.txt, agent-integration, SDK-references).
+- The screenshot is a live testnet explorer, not decoration: **6 open HTLCs, 94 expired awaiting refund**, **0 PoL proofs in 24h**, **10 validators vs 724 miners** — while the official page still says six founding validators. Page and dashboard disagree, as you'd expect this early.
+- Incentive: names FLOP Labs directly → ecosystem promotion as much as technical tip. Discount framing, technical content holds.
+- For you: a dedicated skill beats a bare web link, and your setup already has that shape (TCLK + MCP server installed globally). The `flop` command isn't on PATH — which is exactly why keeping the npx form is worth it. Two actions today: the broken faucet link, and those 94 expired hashlock channels sitting unpaid.
+- Not checked: full skill end-to-end, gateway/quota paths, faucet limit.
+- Counts: audio carries ~36r/35rt/196 likes/~15,000 views (render time). Live now: **38r / 37rt / 201 likes / 15,548 views**.
+
+MEDIA:/Users/changjieyang/.openclaw/workspace/media/outbound-tts/zackbh-flop-skill.ogg
