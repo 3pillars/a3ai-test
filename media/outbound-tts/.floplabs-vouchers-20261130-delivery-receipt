@@ -1,0 +1,10 @@
+slug: floplabs-vouchers-20261130
+post: https://x.com/flop_labs/status/2127304220538003732
+delivered: 2026-11-30T01:18:10Z (2026-11-30 01:18 PST)
+channel: telegram chatId=5157095960
+messageId: 13610
+messageDelivery: status=settled deliveredTargets=[5157095960] primaryPlatformMessageId=13610 partialDelivery=false sourceReplyDelivered=true
+media: floplabs-vouchers-20261130.ogg (2171015 bytes, 453.81s) asVoice=true mimeType=audio/ogg
+script: floplabs-vouchers-20261130.txt (7307 bytes)
+render: Kokoro mlx-community/Kokoro-82M-bf16 / af_heart via ~/.openclaw/tools/tts/speak.sh
+verify: /tmp/wv32/full.txt — 32/32 load-bearing figures OK; "minor"=0, "palette"=0; status id 19 digits
