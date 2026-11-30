@@ -47,3 +47,7 @@ Build foundation to understand AI deeply enough to direct AI systems (as per Seb
   - Week 5 focus: Microsoft Azure AI (learn.microsoft.com/training)
 - 2026-11-16 → week 38 → cycle position 6 → *Cloud & Deployment* (Week 5-6 block)
   - Week 6 focus: AWS AI Services (skillbuilder.aws)
+- 2026-11-23 → week 39 → cycle position 7 → *Deep Dives* (Week 7-8 block)
+  - Week 7 focus: NVIDIA - GPU computing (developer.nvidia.com/training)
+- 2026-11-30 → week 40 → cycle position 8 → *Deep Dives* (Week 7-8 block)
+  - Week 8 focus: Meta - PyTorch (ai.meta.com/resources)

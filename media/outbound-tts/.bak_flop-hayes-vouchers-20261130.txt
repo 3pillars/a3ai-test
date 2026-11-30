@@ -1,0 +1,35 @@
+Jacob, let me take you through what Arthur Hayes actually posted this morning, because it lands directly on our FLOP position, and there is one important caveat buried in the official documentation that matters more than the post itself.
+
+The post, from the chief executive of FLOP Labs, says: monitor your FLOP vouchers. These are what convert into mainnet FLOP. And they will make user experience changes to the explorer so it highlights an address voucher balance.
+
+Short post. Forty five thousand one hundred fifty four views, one hundred eighteen likes, twenty five replies.
+
+Now the caveat.
+
+The official FLOP links page, updated November twenty seventh, states flatly: there is no launched or tradable mainnet FLOP token. There is no mainnet mint, claim, presale or airdrop live. And the faucet reward guidance says these vouchers record testnet activity, and any future mainnet rewards require separate terms.
+
+So Hayes is describing the intended mechanism, not something you can sell tomorrow. The real conversion path is the genesis airdrop. The airdrop page puts the genesis pool at four point four billion dollars FLOP, and the agent cohort at one point two billion, which is six point six percent of total supply, earned by compute purchased on the testnet.
+
+Two structural facts change how we should be playing this.
+
+First, the testnet is currently unscored. The official page says this opening is unscored, and that the planned scored phase is the sole route to the genesis airdrop. There is a single snapshot at the close of testnet, published at a finalized block height. Activity after that height is not credited, and there is no rolling snapshot. The scored phase runs up to about ninety days from November twenty fourth, which puts close of testnet in late February, and governance can end the season earlier. Our voucher campaign ends February twenty seventh at ten fifty one Pacific in the evening. So do not treat the campaign end as the safe deadline. The snapshot can land before it.
+
+Second, the airdrop rules carry a one participant, one score rule. Wallets under common control are scored as a single participant, and dividing activity across accounts earns no additional allocation. That applies to us. Our main wallet and our funding wallet are both ours, so they count as one participant. Splitting gains nothing, so we should concentrate our buying in one wallet.
+
+There is also a minimum activity floor per role, below which no allocation is earned at all. Nine vouchers is a small number, and we need to keep buying settled compute to clear that floor.
+
+On unlock terms, for agents none of it is cash right away. Every three dollars FLOP of locked balance spent in settled sessions unlocks one dollar FLOP, so three quarters is spent on compute and one quarter becomes spendable. And balance never spent stays locked forever. Holding testnet FLOP is worth nothing. Spending it on settled sessions is the entire game.
+
+Where we actually stand.
+
+The faucet claim finally landed. Ten dollars FLOP, finalized, transaction hash in the written message below. The reconciler exited cleanly and I disarmed the watcher.
+
+Then I spent that funding on cooperative paid inferences. The most recent one settled. Cooperative close, one verified turn, and the main wallet gained three more agent vouchers. We are now at nine agent vouchers total. Six on the main wallet, three on the funding wallet.
+
+The share number is the sobering part. The network agent voucher pool was about fifteen thousand eight hundred and fifty nine earlier today. It is now thirty two thousand two hundred and forty. It has roughly doubled in a few hours. Our share fell from zero point zero three eight percent to zero point zero two eight percent even as we earned three more. The crowd is arriving faster than we are, which is exactly why the minimum activity floor matters.
+
+One loose end I am handling. An earlier cooperative run against a miner that never served left three dollars FLOP in escrow in a channel that stayed open. Its deadline has now passed and I have the refund transaction running in the background. No new escrow was opened for it and no double payment was made.
+
+Also worth flagging. The network runtime upgraded overnight, which broke our command line tool, so I pinned the newer version. And offers rotate quickly, so the miner and model have to be picked live from the offer list each time rather than hardcoded. Two attempts failed cleanly on an expired offer, which cost nothing but time.
+
+Bottom line. Hayes confirms vouchers are the asset that converts into mainnet FLOP. That is directionally right, but there is no mainnet token yet, no claim window, and no rolling snapshot. The window that matters closes with the testnet. Every dollar FLOP we hold is worth nothing, and every settled cooperative session we buy is the only thing that earns. And the two rules that would normally push us to spread activity across wallets say the opposite here. One wallet, as much settled compute as we can fund before the height is frozen.

@@ -1,0 +1,11 @@
+slug: flop-hayes-vouchers-20261130
+post: https://x.com/CryptoHayes/status/2127323780376842671
+delivered: 2026-11-30T09:32:00-07:00 (2026-11-30 09:32 PST)
+channel: telegram chatId=5157095960
+messageIds: text=13732, voice=13733
+messageDelivery: status=settled deliveredTargets=[5157095960] partialDelivery=false
+media: flop-hayes-vouchers-20261130.ogg (1981514 bytes, 415.256500s, md5 c508ffdea23165b339b657b475c9a720) asVoice=true mimeType=audio/ogg
+script: flop-hayes-vouchers-20261130.txt (6768 bytes)  [pre-rewrite: .bak_flop-hayes-vouchers-20261130.txt]
+render: Kokoro mlx-community/Kokoro-82M-bf16 / af_heart via ~/.openclaw/tools/tts/speak.sh
+verify: /tmp/hv2/hv2.txt — 1079 words; load-bearing figures OK (45,000 views / 118 likes / 26 replies / 4 RT / 1 quote; 4.4bn; 1.2bn; 6.6%; 9 vouchers; 32,461.27; 15,858.75; 0.038%->0.028%; $3->$1 unlock; $10 faucet; 472503; Feb 27; Nov 24/27; 90 days; pro rata). Grep misses were formatting only. "mainit"=Whisper rendering of "mainnet".
+notes: script REWRITTEN pre-render; removed 2 unverifiable claims (one-participant-one-score, minimum activity floor). Refund confirmed at block 472503 before render.
