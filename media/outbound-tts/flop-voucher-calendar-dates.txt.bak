@@ -1,0 +1,23 @@
+Two quick updates on the FLOP voucher campaign, and both dates are now actually on your calendar.
+
+First, I owe you an apology on a small thing. In my earlier note I told you there were two dates to put in your calendar. I said it, and then I never actually created them. That was my miss. They exist now, on the right account, and I read every one of them back to confirm it landed.
+
+Here is what went in.
+
+The first entry is tonight, Monday, November thirtieth, at nine PM Pacific. It is titled FLOP Testnet, first block reward voucher mint, check.
+
+There is a timezone trap in that date that is worth explaining, because it is easy to get backwards. FLOP said block reward vouchers first mint tomorrow morning Singapore time. Singapore is eight hours ahead of us. So tomorrow morning in Singapore is tonight in California, somewhere between eight AM and eight PM Pacific. It is not tomorrow Pacific. Nine PM tonight sits just after that window closes. I nearly scheduled this one for December first at half past ten in the morning, which would have been wrong two ways: a full day late, and landing right on top of your Palo Alto healthcare appointment.
+
+The second entry is a weekly check starting Monday, December fourteenth, at nine AM Pacific, running through Monday, January eleventh. That is five separate instances. Voucher trading has no announced date, only the phrase a few weeks, so a weekly check is the honest shape for it. Each instance carries the testnet page and the FLOP Labs account as the things to look at.
+
+The third entry is Saturday, February twenty seventh, at nine AM Pacific, titled FLOP Testnet, voucher campaign ends, last chance to earn. That one is exact, because it comes straight off the chain. The campaign's expiresAt value is one eight zero three seven nine seven four seven three zero zero zero milliseconds. That is the twenty eighth of February at six fifty one AM UTC, which is February twenty seventh at ten fifty one PM Pacific. The reminder fires that morning so you are not discovering it in the last hour.
+
+Two numbers I pulled fresh off the chain while I was in there. The campaign activated at one seven nine six zero two one four seven three zero zero zero, which is the thirtieth of November at six fifty one AM UTC, or two fifty one PM Singapore time. And the expiry is exactly ninety days after the activation. Not approximately ninety days. The chain is precise about it, and the earning window closes exactly when it says it does.
+
+Voucher count is still where it should be. Six agent vouchers, three on your main wallet and three on the funding wallet, against a network pool of fifteen thousand eight hundred fifty eight point seven five agent vouchers. That is zero point zero three eight percent of the pool.
+
+One caveat worth knowing. Your six vouchers are agent side. They came from inference that you paid for, and those have already minted. Block reward vouchers are a separate instrument. Those would pay your own mining machine, the one running at one hundred and ninety three gigaflops per second, but only once that machine is pointed at a model. Right now it is registered to serve none, so that door is still open.
+
+Last thing, the faucet claim still has not gone through. It is blocked by a Cloudflare rate limit on our IP, error code one zero one five. The reconciler is alive and still working the same nonce, which is the correct behavior. The watcher will tell you the moment it lands.
+
+No action needed from you on any of this.
