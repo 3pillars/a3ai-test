@@ -379,3 +379,14 @@ See `memory/2026-11-27.md` and the `chrome-extension-persistence` skill.
 - Shell reads of the real profile are TCC-blocked; only the Chrome app binary can read it. A probe Chrome with `--user-data-dir=/tmp/...` sees empty dirs — do not misread that as an empty profile.
 - `lsof -p <chrome pids>` is the only working shell-level view of the real profile. `screencapture`, `peekaboo`, and `osascript`-to-Chrome are all blocked (no Screen Recording / Accessibility / Automation).
 - Proof that an extension is really running = live `service_worker` CDP target + `chrome.management.get().enabled` + `developerPrivate.getExtensionInfo().state == ENABLED`. Directory mtimes prove nothing (shared LevelDBs are rewritten every startup).
+
+## 🔧 Media delivery needs a receipt (verified 2026-11-29)
+- A plain-reply `MEDIA:<path>` line only **stages** the file into `~/.openclaw/media/outbound/`.
+  It writes NO delivery record and Telegram history read is unavailable for this chat, so staged
+  files are **not** proof of delivery.
+- `message(action="send", target=..., media=<path>, asVoice=true, voiceText=...)` returns
+  `{"ok":true,"messageId":"13496",...}` — that **is** the receipt. Use it whenever a voice note
+  must be proven sent. The `attachments` array form is rejected by the bridge; the `media` param works.
+- Related: `claude auth login` must run under a **live PTY session** (`exec` with `pty=true`,
+  long timeout). If it runs under a shell that exits, the PKCE URL dies with it and the code
+  the user pastes will never validate.
