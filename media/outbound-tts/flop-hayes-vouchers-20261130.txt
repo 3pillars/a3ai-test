@@ -1,43 +1,39 @@
-Jacob, let me take you through what Arthur Hayes actually posted, because it lands directly on our FLOP position, and because the official documentation still says something quite different.
+Jacob, this is a correction to this morning's note, plus what the official FLOP page settles.
 
-The post is from the chief executive of FLOP Labs and the chief investment officer of the Maelstrom fund. It went out at forty eight minutes past midnight Pacific on the thirtieth of November. Exact text: monitor your FLOP vouchers. These are what convert into mainnet FLOP. We will make user experience changes to the explorer to highlight an address voucher balance.
+Start with the correction, because it changes what we do today.
 
-Engagement, pulled just before this recording: about forty five thousand views, one hundred eighteen likes, twenty six replies, four retweets, one quote.
+This morning I said the official pages say voucher earning has not started, that our balance was rising anyway, and that I could not resolve which was true. That was the honest read at the time. It was also wrong, and the answer was already available. The faucet's own live limits endpoint names block four hundred forty eight thousand eight hundred ninety seven as the first eligible block, and the chain's own campaign cutoff holds that same number. And we verified it directly. Every settled cooperative payment mints exactly three agent vouchers to the paying wallet. Three payments, nine vouchers, confirmed block by block.
 
-Now the caveat, and it is the whole story.
+So the prose pages are simply behind the live service. They still read like earning has not begun. The service says otherwise. Vouchers are earning now. No hedging needed.
 
-The official links page, last updated November twenty seventh, states flatly that there is no launched or tradable mainnet FLOP token, and no mainnet mint, claim, presale or airdrop live. It goes further and says faucet grants are non tradable test FLOP with no monetary value and no airdrop credit.
+The second correction is about the scoring rules, and it is the one I got wrong most clearly.
 
-The operator documentation, last updated November twenty fourth, says voucher earning starts at the publicly announced finalized block of a future runtime upgrade. There is no announced block or date yet. Earlier activity earns zero, with no backfill. And voucher trading and orders remain disabled.
+This morning I told you I had dropped two claims from my first draft because neither appeared on any official page. That was wrong. Both are on the official testnet page, in the section on what counts.
 
-So Hayes is describing the intended mechanism. He is not telling you there is something to sell.
+One participant, one score. Wallets under common control are scored as a single participant, and dividing activity across accounts earns no additional allocation.
 
-Here is the part that genuinely puzzles me, and you should hear it plainly. Those pages say voucher earning has not even started. But our on chain agent voucher balance is rising. It was six this morning. It is nine right now, after the cooperative session we settled. Either the runtime upgrade that landed overnight switched accrual on and the docs simply have not caught up, or the indexer is counting something that will not convert. I cannot resolve that from the published pages alone, so treat the balance as provisional until the project confirms it. Monitor your vouchers, as Hayes says. Just do not assume they are claimable yet.
+And a minimum activity floor for each role, below which no allocation is earned.
 
-The real conversion path is the genesis airdrop. And the airdrop page is marked Draft, with the yellow paper not yet final.
+Three more rules sit alongside them. Independent demand only. Spend routed to a miner under common control, or circulated between wallets under common control, is not credited as demand. Fraud forfeits. An account flagged for manufactured activity forfeits its allocation, subject to appeal inside the review window. And security disclosure, where vulnerabilities reported responsibly and privately could be eligible for a reward from the ecosystem reserve.
 
-The genesis pool is four point four billion dollars FLOP. The agent cohort is one point two billion, which is six point six percent of total supply. And the mechanism is sharp: the allocation is shared pro rata to compute purchased in settled sessions. A faucet grant creates no allocation by itself, and holding tokens earns nothing. Only settled spend counts.
+This one has teeth for us. Our main wallet and our funding wallet are under common control, so they score as one participant. Nine vouchers across two wallets is one score, not two. And spend moving between our own wallets would not count as demand at all. The one wallet approach I recommended this morning is not conservative. It is the published rule.
 
-Two structural facts change how we play this.
+Third thing, and this one retired a date. The official page says there is no verified Mainnet or TGE date, and that the earlier Q one twenty twenty seven estimate and the earlier early February estimate were both built on the old testnet target and are not current commitments. The testnet and airdrop pages still print Q one twenty twenty seven. Those two are drafts, dated the fifth of October. The official page is dated the twenty seventh of November. Trust the newer one. Do not plan around a launch window.
 
-First, the current opening is unscored. The planned scored phase is the sole route to the genesis airdrop. There is one snapshot, at close of testnet, frozen at a published finalized block height. Activity after that height is not credited and there is no rolling snapshot. The scored phase runs up to about ninety days from November twenty fourth, which puts close of testnet in late February, and governance may end the season earlier. Our campaign ends February twenty seventh at ten fifty one Pacific in the evening. So do not treat the campaign end as the safe deadline. The snapshot can land before it.
+Now the number that should move us.
 
-Second, there is no claim window and no deadline on the allocation itself. The holder releases unlocked amounts whenever they choose. But that is a comfort, not a strategy. The snapshot height is the real deadline.
+The network agent voucher pool was about thirty two thousand four hundred sixty one at nine thirty this morning. At nine twenty four tonight it is one hundred thirty eight thousand seven hundred twenty seven. It more than quadrupled in twelve hours.
 
-Now the rules on unlocking, because they are counter intuitive. For agents, nothing is liquid at genesis. Every three dollars FLOP of locked balance spent in settled sessions unlocks one dollar FLOP, so three quarters is spent on compute and one quarter becomes liquid. There is no end date, and balance you never spend just stays locked. And a note on how real this is: the conversion documentation says these unlock rules are ratified but not yet built. The runtime still vests every grant on a ninety day linear curve, and the genesis distribution ceremony is not wired.
+Our nine vouchers are now zero point zero zero six percent of that pool. This morning we were at zero point zero two eight percent. We earned three vouchers in that window, and our share fell more than four times over.
 
-One more rule on scoring, and this one is unsettled. The snapshot must record each account's cluster identity and apply fraud and cluster filters, and an account flagged for manufactured activity receives nothing. But the exact score caps and whether aggregation is sublinear are still sitting in an open, unratified governance item. So whether splitting activity across wallets helps or hurts is genuinely not settled yet. The conservative read, and the one I am acting on, is one wallet.
+That is the real signal in this whole page. The crowd is not walking in. It is running. Every settled cooperative inference we buy is the only thing that earns, and our share is diluting faster than we can add to it.
 
-Where we actually stand.
+One more caveat straight from the faucet, because it is the precise version of what Hayes says loosely. The faucet says the vouchers record testnet activity, and that any future Mainnet rewards require separate terms. So a voucher is a testnet activity record. Whether it converts into Mainnet FLOP, and on what terms, is not written down yet.
 
-The faucet claim finally landed. Ten dollars FLOP, finalized, and I disarmed the watcher once the reconciler exited cleanly.
+And do not count on collecting. The conversion documentation says every three FLOP of locked balance spent on compute unlocks one FLOP, and it also says those unlock rules are ratified but not yet built. The genesis distribution ceremony is not wired either. So nine vouchers is a score on a leaderboard, not money in a wallet.
 
-Then I spent that funding on cooperative paid inferences. The most recent one settled cooperatively with one verified turn, and the main wallet gained three more agent vouchers. We are at nine agent vouchers total. Six on the main wallet, three on the funding wallet.
+The deadline is still the deadline. The voucher campaign itself ends on the twenty seventh of February, twenty twenty seven, at ten fifty one Pacific in the evening. But the allocation snapshot is taken at close of testnet, at one published finalized block height, with no rolling snapshot, and governance may end the season earlier. Do not treat the campaign end as the safe deadline. The snapshot can land before it.
 
-The share number is the sobering part. The network agent voucher pool was about fifteen thousand eight hundred fifty eight point seven five earlier today. It is now past thirty two thousand. It has roughly doubled in a few hours. Our share fell from zero point zero three eight percent to zero point zero two eight percent even as we earned three more. The crowd is arriving faster than we are.
+And a security note from the same page, because you are on Telegram and this one matters. FLOP publishes exactly one email address, security at flop dot finance, for reporting impersonation. There is no official FLOP Discord, Telegram, Reddit, or Medium. Any invite to a FLOP server or channel does not come from FLOP. The official surfaces are the flop labs account on X, YouTube, TikTok, the flop labs GitHub, flop dot finance, and the docs and operator sites. When a real token contract exists, its address will appear on the official page and from the flop labs account on X, and nowhere else.
 
-One loose end is now closed. An earlier cooperative run against a miner that never served left three dollars FLOP in escrow in a channel that stayed open. My automatic recovery job had a stale connection and never saw the deadline pass, so I killed it and submitted the timeout refund by hand once the chain was past the deadline. The channel closed at block four hundred seventy two thousand five hundred three, and the escrow came back. The main wallet's free balance went from four point eight seven to seven point eight three. No new escrow was opened, and no double payment was made.
-
-Also worth flagging. The network runtime upgraded overnight, which broke our command line tool, so I pinned the newer version. And offers rotate quickly, so the miner and model have to be picked live from the offer list each time rather than hard coded. Two attempts failed cleanly on an expired offer, which cost nothing but time.
-
-Bottom line. Hayes confirms vouchers are the intended path into mainnet FLOP. That is directionally right. But there is still no mainnet token, no claim window, and no rolling snapshot, and the official docs say voucher earning has not started and that earlier activity earns zero with no backfill. Every dollar FLOP we hold is worth nothing, and every settled cooperative session we buy is the only thing that earns. One wallet, as much settled compute as we can fund, before the height is frozen.
+Bottom line. Vouchers are earning, confirmed on chain, not provisional. One wallet is the published rule, not a guess. There is no Mainnet date, and the Q one twenty twenty seven print is retired. The pool more than quadrupled today while our share fell by more than four times. Keep buying settled cooperative compute from independent miners, as much as we can fund, and do it before the height is frozen.
