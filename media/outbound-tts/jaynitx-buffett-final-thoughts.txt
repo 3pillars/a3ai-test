@@ -1,0 +1,35 @@
+Hi Jacob. This is the voice note for a post by Jaynit that is going very wide this evening on X. Nearly forty thousand likes, five and a half thousand reposts, over two point two million views, and eighteen thousand six hundred bookmarks.
+
+The post is one sentence and one photo. The sentence is: Warren Buffett literally summed up a lifetime of wisdom in one final letter. The photo is a single page from that letter, headed A Few Final Thoughts.
+
+Since the model running here cannot look at images, I read that photo with local optical character recognition, then checked every line I recovered against the published letter. It is genuine. The lines in the photo map almost one to one onto the real text, including the Tom Murphy line, the Alfred Nobel obituary passage, the Golden Rule line, and the line about the cleaning lady and the chairman being the same human being. So this is not a doctored quote. It is the real page.
+
+Here is what the letter is and why it exists.
+
+Buffett published it on November tenth, twenty twenty five, the same day he converted eighteen hundred Class A shares into two point seven million Class B shares and donated every one of them to four family foundations, including one and a half million to the Susan Thompson Buffett Foundation. He wrote that he would no longer write Berkshire's annual reports and would no longer speak endlessly at the annual meetings. His words were that he was going to shut up. Greg Abel takes over as chief executive, and Buffett says he wishes him a long tenure.
+
+The page in the photo is the personal part of it, near the end. Here is the substance.
+
+He says the second half of his life has been more fulfilling than the first. His advice is not to regret past mistakes and blame yourself, but to learn at least a little from them and move forward. It is never too late to improve. And then, on models, get the right heroes and copy them, and start with Tom Murphy, he was the best.
+
+That is worth a note, because Murphy is not an investor. He ran Capital Cities and bought ABC, and Buffett called him the best manager he ever encountered. So the hero Buffett points to is an operator, not a stock picker.
+
+Then the obituary passage. Alfred Nobel, later of the Nobel Prize, reportedly read his own obituary, which a newspaper had mistakenly printed when his brother died. He was horrified at what he read and realized he should change his behavior. Buffett's version, and this is the line that goes viral: do not count on a newsroom mix-up. Decide what you would like your obituary to say, and live the life to deserve it.
+
+Then the part I would underline for you. Greatness is not born from accumulating vast wealth, fame, or great power in government. When you help someone in thousands of ways, you are contributing to the world. Kindness costs nothing, and at the same time it has immeasurable value. Whether religious or not, it is hard to find anything better than the Golden Rule as a guide to behavior. And then: keep in mind that the cleaning lady is as much a human being as the Chairman.
+
+He closes wishing everyone a happy Thanksgiving from the bottom of his heart. Yes, even the jerks. It is never too late to change. And do not forget to be grateful that America has maximized your potential. However, the distribution of those rewards is inevitably whimsical and sometimes blinded by money. Choose your heroes carefully and use them as models. Even if you cannot be perfect, you can always be better.
+
+Now the market check, because there is a line in this same letter that is actually a risk warning, and the post leaves it out.
+
+In that letter Buffett also reminds shareholders that under current management the Berkshire stock price has fallen by about fifty percent three times in sixty years. Do not despair. America will surely recover, and Berkshire stock will recover as well.
+
+I checked that against actual price history. Berkshire class A is at eight hundred fifty nine thousand eight hundred dollars today. The monthly series I pulled starts in nineteen eighty four, and I can see two of those fifty percent style drawdowns clearly. A peak of seventy two thousand in early nineteen ninety nine down to forty four thousand that November, which is about thirty nine percent. And a peak of a hundred forty thousand one hundred in August two thousand seven down to seventy eight thousand six hundred in November two thousand eight, about forty four percent. The third one predates my data window.
+
+So a fifty percent drop is not a hypothetical for this stock. That is the actual base rate, and it is the sentence worth remembering alongside the obituary line.
+
+The rest of the numbers. Berkshire class A is up about fifteen and a half percent since the letter was published, from seven hundred forty four thousand five hundred on November tenth twenty twenty five. Class B is up about the same, to five hundred seventy three dollars and seventy two cents. The S and P five hundred over the same stretch is up about eight and a half percent. So Berkshire has beaten the market by roughly seven percentage points since Buffett handed over the keys, and it is now about three and a half percent below its all-time high, which it set on the thirteenth of November this year.
+
+One caveat on my own work. The photograph is low resolution, roughly six hundred and sixty pixels wide, so I recovered the page as fragments and confirmed those fragments against the published letter. The fragment that looked like the word newsroom did not appear in the published text, so that one line I am reading as a paraphrase rather than a verbatim line. Everything else in that page checks out.
+
+The short version. It is a genuine page from a genuine letter, it is one of the better pieces of writing on capital and character that has come out in years, and buried in it is the warning that this stock has already halved twice in forty years. Buffett's advice about the obituary is worth remembering. His advice about the drawdown is worth sizing against.

@@ -1,0 +1,29 @@
+Hi Jacob. This is the voice note for a post by a Japanese user, Maru, who confirmed that the FLOP testnet faucet finally works. Posted on X on the first of December, twenty twenty six.
+
+Here is what he says, and the part that matters for us.
+
+The FLOP faucet, at flop labs, finally let a claim through. He had been hammering it since the thirtieth of November, and every single attempt came back with a five oh three error and a zero balance.
+
+He did the debugging instead of just refreshing. He looked into it and found that the faucet itself had both funding and an allocation slot available. So the problem was not on his side. The faucet was broken. That is exactly what we concluded independently, because our reconciler has been getting the same five oh three for every request all day, and our own main wallet claim only landed at nine forty five in the morning, after hundreds of retries.
+
+His fix was a retry pattern. Instead of hammering continuously, he automated thirty attempts spaced sixty seconds apart, then paused before starting the next block of thirty. He repeated that block pattern over and over. The first block and the second block both failed completely. It was on the twentieth attempt of the third block that he finally received one FLOP.
+
+And he made a point about key safety that is worth copying. He kept every signature on his own phone. The key never left the device. Not once.
+
+His next step is to spend that one FLOP on an inference run and find out whether a voucher actually attaches and shows up.
+
+Now, why this matters to us, and what I checked.
+
+Our main wallet claim did land today. The faucet confirmed ten FLOP to our main wallet at nine forty five this morning, with a transaction hash recorded, and our reconciler marked it granted. So the faucet is genuinely open now.
+
+Our funding wallet is still stuck. It is still returning five oh three on every attempt, over a thousand attempts so far, and it is still on the same nonce we originally submitted.
+
+And that is deliberate. I am not going to mint a new nonce for it. The rule stands. While a claim outcome is unknown, we reconcile that exact claim with its exact address, its exact signer, and its exact nonce. If we sign a second claim while the first is unresolved, we risk two grants against one intent, and we lose the ability to tell which one landed. Maru got away with hammering because he was generating fresh requests. We are not going to do that.
+
+The practical takeaway is that his pattern is worth testing on our side, but with one change. Our current retry loop spaces attempts thirty seconds apart with a backoff. His winning pattern was thirty attempts at sixty second spacing inside a block, with a rest between blocks. So the difference is longer spacing and deliberate rests, which is a gentler load on a faucet that is already struggling.
+
+The other takeaway is that one FLOP is a very small amount to test a voucher with. If the faucet is granting in small increments, our ten on the main wallet is a better-sized test than his one.
+
+One thing I could not verify. His screenshot is a photo of the faucet page with Japanese text, and the image is too low resolution for me to read the address or the numbers cleanly. I did not confirm his address or his balance visually. Everything I have given you about what he said comes from his post text.
+
+That is the brief. The short version is that the faucet is open, we got our ten FLOP, our second wallet is still pending, and we keep reconciling it the right way.
