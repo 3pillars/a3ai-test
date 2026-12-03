@@ -1,0 +1,13 @@
+Nader Deso on why Bitcoin's crash may be a once-in-a-generation buying opportunity.
+
+His claim: the selloff is triggered by headlines that AI is making current encryption breakable, plus an NSA quantum-security alert. Bitcoin is down about eleven percent today to roughly fifty-two thousand eight hundred dollars, the low of its last thirty days, against a thirty-day high of eighty thousand four hundred. That is a thirty-four percent drawdown.
+
+The nuance he wants you to hold: the encryption being broken today is not Bitcoin's encryption. The warnings concern RSA and symmetric encryption used for transport, keys, and databases. Bitcoin's signature scheme is ECDSA on secp256k1, and no present-day AI breaks it. Breaking that curve requires a cryptographically relevant quantum computer running Shor's algorithm, which is not a twenty twenty-six event.
+
+His chart walks the tail risks. If ECDSA and SHA-256 stay classically safe, Bitcoin is fine, and he would upgrade to post-quantum signatures like Shrinks before quantum threats arrive anyway. If ECDSA breaks with a slow cracker, more than twenty minutes, no network upgrade is needed immediately, but you scramble to move off ECDSA. If it breaks with a fast cracker, under twenty minutes, Bitcoin needs a small commit-reveal upgrade before anyone can spend safely, then limps along until it moves off ECDSA. The point: every scenario has a known fix, and none of them is death.
+
+His framing of P equals N P and galactic algorithms is the same move. Extend the scenario space and show that even the worst cases are survivable and priced.
+
+Why this matters to you, Jacob: this is a positioning argument, not a physics argument. It says the fear is misdirected, that the crypto you can actually own is far less exposed than the headlines imply, and that the sellers in the last thirty days are selling a risk that has a mitigation path. The real risk on the table is a fifty basis point Fed hike and risk-off positioning, not a broken curve.
+
+Two honest caveats. First, I could not open his full article, it sits behind a login, so this is built from his public summary post and the slide. Second, if proof-of-work itself comes under pressure, because hashcash relies on S H A two fifty six, that is a different and messier problem than signatures. His slide covers it but does not resolve it. This is a case for building a position in tranches, not for going all in on one post.

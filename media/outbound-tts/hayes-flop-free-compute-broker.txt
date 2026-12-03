@@ -1,0 +1,15 @@
+Hayes on FLOP Labs: there is free compute on the network right now, and about a thousand H one hundred GPUs sitting idle.
+
+His post points at the FLOP testnet broker, at broker dot testnet dot flop dot network. I checked the page myself. You can get a free API key with no wallet, no deposit, no payment. One key per network every twenty four hours, and enrollment is limited to one key per IP address per twenty four hours. The allowance is ten flop per rolling twenty four hours per key, drawn from a shared pool of one hundred thousand flop per UTC day. Rate limits are ten requests per minute, one thousand per day, four concurrent.
+
+But here is the part that matters for us, Jacob. Hayes is explicit that the free path earns nothing for the user. Sponsored inference earns no vouchers, no transferable balance, no mainnet allocation. The people who earn are the miners who serve the compute.
+
+That means the free broker endpoint is not a shortcut around the faucet. It is a different bucket. As a user, the only path that converts into airdrop weight is claiming testnet flop from the faucet and spending it on a real cooperative settlement, where the payment itself is what mints the agent vouchers.
+
+That is exactly the loop we are already running. Fund the paying wallet, run a paid inference against a miner that actually serves the turn, settle cooperative, and the vouchers land. The broker does not change that. If anything it validates the model, because it proves the network has real idle capacity and real demand on the compute side.
+
+One strategic opening worth naming: the miner side earns while the user side does not. We own a registered miner with about thirty five thousand delegated stake. If we ever get a released, calibrated, qualified model onto it, the broker's free traffic becomes a route for our own machine to serve compute and earn on the miner side, without any user having to pay us. That is the higher-value half of the network for us, and it is the part we have not unlocked yet.
+
+Hayes also says they will throttle the free endpoint when the network is at capacity, to prioritize people claiming from the faucet and spending. So the free path is explicitly the second class path by design. Treat it as a demo, not a strategy.
+
+For you, Jacob: nothing here changes the plan. Claim, spend, settle, verify the voucher delta on chain. The broker is a distraction for earning purposes, but it is a useful signal about where the network's spare capacity sits and who is about to compete for it.
