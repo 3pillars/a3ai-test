@@ -1,0 +1,13 @@
+Sarah Guo on the real skill in the age of superintelligence: knowing which problems are intelligence-bounded.
+
+Her dad taught her early that most ambitions have a threshold intelligence required to achieve them, beyond which the marginal returns to intelligence fall off pretty dramatically. She was distraught to discover she was not the smartest person in the room among hardcore engineers. Now she gives that as a gift to her own "really cool but intelligence-bounded kids."
+
+Her list of what actually explains the variance in human achievement: work ethic, choice of objective, relationships, charisma, shamelessness, conviction, pain tolerance.
+
+Her sharpest target is AGI-pilled economic analysis. The mistake: assuming capability advancement means markets are easy to conquer. The ability to design a building cheaply does not get you another Manhattan. Writing better software than Amazon does not get you Amazon. Perfect scientific judgment does not get you ten years of clinical data tomorrow, or a drug through the FDA.
+
+Her key line: being smarter than everyone in a market is not the same as having access to that market. Distribution is an accumulated asset, not an intelligence problem.
+
+Her conclusion: enormous returns to being creative about how to apply abundant intelligence to the world's other constraints. That is much of the entrepreneurial opportunity of our era. But you have to understand the constraints first. Remove the limiting factor and the other factors suddenly matter far more.
+
+For you, Jacob: this is the map for where agent economics actually live. Intelligence is becoming cheap and abundant, so it stops being the bottleneck. The bottlenecks become distribution, capital, regulatory approval, data accumulation, relationships, and execution under constraint. The playbook is no longer "be the smartest in the room." It is "find a constraint that is not an intelligence constraint, and be the person who removes it."
