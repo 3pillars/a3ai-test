@@ -21,6 +21,7 @@
 - **Format:** Bullet points > paragraphs for complex info
 - **Email:** Detailed summaries in Chinese when recipient prefers it
 - **Tone:** Concise, actionable insights
+- **Shared posts:** For any post/link Jacob shares and I take action on, deliver the written takeaways only — no audio file. Voice notes are opt-in, on explicit request (2026-12-03).
 
 ## What "Good" Looks Like
 

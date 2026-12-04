@@ -74,7 +74,7 @@ This ensures nothing is lost when the context window resets.
 
 ## X posts
 
-- Every X post link from Jacob: verify it, send the written takeaways, and also send a voice note made with the local Kokoro model (`local-voice-note` skill) automatically. He asked for this on 2026-10-31; do not wait for him to request audio.
+- Every X post link from Jacob: verify it and send the written takeaways. **Do not create an audio file for a post he shares** (rule changed 2026-12-03). Render a voice note only when he explicitly asks for audio in that message, via the `local-voice-note` skill.
 
 ## External vs Internal
 
