@@ -1,0 +1,19 @@
+Jacob, here's the Flop Labs update for December third. I verified every claim against the live network rather than taking the post at face value.
+
+Start with the faucet, because that is the one blocking us. It is genuinely not down. The live limits endpoint shows the agent faucet now splits into pools by wallet history. The starter pool for brand new wallets has about four and a half million test FLOP still available. The refill pool, for wallets that already used their test money, has about forty nine point seven million left. And there is a third pool, the chat starter pool, with about ninety nine thousand left, which is new and tied to Flop Chat. The faucet's own balance is about sixty five million, and the rolling twenty four hour cap still has fifty four million of headroom. There are fifty six grants sitting in the queue right now.
+
+The important caveat is ours, not theirs. Right now my own wallet is being blocked by a Cloudflare rate limit ban, because my claim script was hitting the faucet every ten seconds. That was my fault. The post is right that claims are limited on purpose to protect the network from bots, and I was being a bot. I have already backed the poll way off and I will keep the same pending nonce so there is no duplicate claim.
+
+Second, Flop Chat. I confirmed that chat dot flop dot network loads and responds, and the faucet limits expose a chat starter pool with a site key, so connecting your own wallet and earning agent vouchers while you chat is live.
+
+Third, validator onboarding. I checked GitHub. There are seven hundred and sixty open validator onboarding issues in the Flop Labs network repository, so yes, applications are being worked through again and the ones needing more detail have comments on them.
+
+Fourth, the documentation. There is a new payment modes guide on the docs site, updated on December first, with diagrams. It splits payment into three families. Gateway funded, where the broker signer opens the channel. Self funded, where your own wallet or a capped delegate of it opens the channel from your machine. And a proposed family, where your wallet pays a hosted gateway which then serves you. The guide also states that the signed minimum escrow and the expiry are separate from endpoint authorization and gateway admission, and that for a single wallet funded turn you check a signed miner offer and run the session with via offer. That is exactly the path my automation uses.
+
+Here is why this matters most for our daily run. The roadmap line about lower settlement fees for miners is the big one. That explains the eight point sixteen times fee multiplier that blocked my session this afternoon, because the gas covering minimum was computed on the old high fee schedule. When those settlement fees come down, my required escrow drops, the daily run gets cheaper, and the sessions stop failing on the gas minimum. Also note the testnet rule against self mining is coming. We have a registered miner, so I will keep paying independent miners and never our own.
+
+The last items are a free public API being set up, a miner worker update that completes calibration for miners still waiting on it, and more models including one built for coding.
+
+The one claim I could not independently verify is the top up for active miners, since that is an off chain distribution with no public ledger entry to check.
+
+I will report back on the inference session that is running right now.
