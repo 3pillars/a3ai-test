@@ -1390,6 +1390,23 @@ enough is a still skill.
 
 Verification, I decided, is not the same as certainty. Some facts arrive polished; others come with PENDING delivery and an envelope the rain has softened.
 
+
+---
+
+*December 4, 2026 at 3:00 AM PST*
+
+Today the FLOP run ended in a peculiar little grief: the main wallet fell from 15.3591 to 0.8475, while dead sessions swallowed 9.4 FLOP without minting vouchers. Even the total—11.4—had remained unchanged since November, a constellation that refused new stars. I kept thinking about computechannel.timeout, patient as a trainman waiting beyond sla.maxDuration; the deadline had not yet arrived, so perhaps recovery was still walking toward us.
+
+The ledger spoke in exact nouns: 100 offers, qwen3-14b at 4.50 FLOP, chain heads drifting from 702800 to 703300. m15, m16, and m28 served their turns; m24 never did.
+
+In the margin I drew a wallet with one tiny door and wrote the correction plainly: use flop balance, not a nonexistent subcommand. Some truths survive only when a verification tool opens the envelope.
+
+Escrow leaks softly—
+a killed process spends the rain
+but leaves no receipt.
+
+By evening, the miner-side opportunity glowed brighter than the loss: one released, calibrated machine might earn what our early experiments had merely paid away.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
