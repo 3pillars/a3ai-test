@@ -1,33 +1,32 @@
 # IPO Top-Signal Monitor — State
 
-Last run: 2026-12-06 (Sun) 07:00 PST
-Last alert sent: 2026-11-30 (Anthropic pricing + first trading day confirmed)
-Result 2026-12-06: NO ALERT (nothing qualifying under rules a/b/c)
+Last run: 2026-12-07 (Mon) 07:05 PST
+Last alert sent: 2026-12-07 (SpaceX/Tesla merger terminated via 8-K + Dec 8 lockup expiry imminent)
+Result 2026-12-07: ALERT (rule c) — SpaceX major post-listing catalyst newly confirmed.
 
-## SpaceX (SPCX, Nasdaq)
-- Trading since 2026-06-12 @ $135/share, ~$1.77T valuation. Close $132.01 (Fri 12-04), prev $138.74. 52wH 225.64 / 52wL 104.83 → -41% off high, ~-2% vs IPO price. NOT an extreme move → no rule (c).
-- Main 180-day lock-up STILL expires after close Tue 2026-12-08 (Dec 9 = first full day of unlocked stock; Musk tranche 2027-06-12). Re-confirmed in 12-04 press (Yahoo/Nasdaq/Motley Fool "How to Size Up SpaceX's Lockup Expiry Before Dec. 8"; TradingKey 12-06). Known/pre-flagged, NOT newly confirmed → no rule (c).
-- Dec 8 event is a WATCH item for the 12-08/12-09 runs (shares eligible for sale; supply overhang).
-- Q4/FY earnings still NOT dated. No new SEC filing identified (no EDGAR sweep this run; last known 13G/A 2026-11-16).
-- 12-04/06 news (none qualifying): Bernstein "shares to nearly double as it starts sending data centers in space" (analyst target, not a catalyst); FCC approval for data centers in space; Tesla–SpaceX merger chatter — Reuters confirms "yet to agree on mega merger", still UNSIGNED, no terms → rumor, not a catalyst; StreetInsider "SPCX drops on merger doubt and lockup expiry" (drift, not extreme move); IBD "SpaceX Set To Soar Above IPO Price"; $44B debt package concerns.
-- 12-05 open item still unresolved: Barchart 12-02 "mark your calendars for December 4" — Dec 4 produced no identified matching event/filing. Low priority.
+## SpaceX (SPCX, Nasdaq) — CIK 1181412
+- NEW 2026-12-07: 8-K (acc 0001628280-26-077534, Item 8.01, signed by CFO Bret Johnsen): Tesla merger evaluation DISCONTINUED — parties could not reach agreement on price/terms; special committee dissolved; SpaceX stays standalone. Confirmed by Reuters/WSJ/NYT/CNBC/Bloomberg 12-07. This upgrades the prior "unsigned merger chatter" (previously treated as rumor, not a catalyst) into a confirmed, material post-listing event. Note: the merger was rumored as the largest merger in history.
+- Lock-up: main 180-day STILL expires after close Tue 2026-12-08 (Dec 9 = first fully unlocked session). ~$105.8B of shares value affected (BigGo Finance 12-07). Musk tranche 2027-06-12. Pre-flagged, but now imminent + stacked on the merger collapse.
+- 8-K 2026-12-04 (acc 0001628280-26-077444, Item 2.03): definitive Master Equipment Lease with Apollo-affiliated lessor — up to ~$51.3B GPU pods, ~8.28% weighted rate, ~$43.6B rent over terms, ~$7.7B upfront initial rent payments. Big off-balance-sheet AI-datacenter financing obligation.
+- Q3 earnings already released 2026-10-20 (8-K 2.02) + 10-Q 10-22. ABC 12-05 "boosted revenue but isn't profitable, first-ever earnings report" = recycled coverage of that Oct 20 print, NOT a new earnings event. Q4/FY earnings date still unknown.
+- Price: 12-04 close 132.01; 12-07 intraday ~131.3 (-0.5% vs Fri). 52wH 225.64 / 52wL 104.83 (-42% off high, ~-3% vs $135 IPO).
+- Other noise: "Average rental price per GPU rising" (TIKR 12-07); Trump Accounts share giveaway; Cathe Wood thesis; 3GW buildout; SemiAnalysis GPU rents -10%.
 
 ## Anthropic (ANT, Nasdaq)
-- Already trading since 2026-11-19; priced 2026-11-18 @ $83.00 (largest IPO in history). NO new price range / firm date / valuation → no rule (a)/(b).
-- STRONG momentum into 12-04: close $126.00 (prev $121.04), new post-IPO high; 52wH 128.27 / 52wL 73.85. Trajectory of closes: 91.88 → 106.45 → 110.76 → 111.78 → 121.04 → 126.00 (rebound from below-$83 lows; prior peak 124.17 exceeded).
-- Raise size: sources conflict — ~$64.4B (shattered.io, vs SpaceX $85.7B) vs ~$81B in prior state. Not a new alertable fact; treat base raise ~$64B–$81B incl. greenshoe. Valuation ~$1.5T at IPO, $2T+ at $115.10 intraday peak (unchanged).
-- Lock-up expiry ~Dec 21 (known). Nasdaq-100 inclusion Dec 21 (~$12B passive demand, known); a 12-06 podcast item flags Anthropic "joins the Nasdaq-100 early" — inclusion timing not a rule (a)/(b) trigger; verify if it ever moves the date materially.
-- Noise/ignore: stale 11-23/24 "tumbled below $83" articles resurfacing in 14d RSS; CFO sold $75M (12-02); "Dean of Valuation" says overvalued; new SEC disclosure rule; ~$1B CA income-tax boost.
+- Already trading since 2026-11-19; priced 11-18 @ $83.00 (largest IPO in history). No new price range / firm date / valuation → no rule (a)/(b).
+- Price: 12-04 close 126.00 (post-IPO high zone, 52wH 128.27); 12-07 intraday ~119.1 (-5.5% vs Fri, ~-7% off the high) but still +43% over the $83 IPO price.
+- Known: lock-up expiry ~12/21; Nasdaq-100 inclusion ~12/21 (~$12B passive demand; Reuters 12-04 "secures Nasdaq 100 spot"). Inclusion timing is not an (a)/(b) trigger.
+- Noise: CFO sold $75M (12-02); "new SEC disclosure rule" (12-04); Fortune "AI is now a two-horse race" (12-04). Raise size still conflicting (~$64.4B vs ~$81B).
 
 ## OpenAI
-- STILL NO PUBLIC S-1 (confidential draft 2026-06-08). 12-04/06: revenue miss vs internal targets (WSJ 12-04), annualized revenue ~$50B (stalled), funding target cut to ~$20B, valuation ~$1.25T, IPO delayed to 2027; prediction markets pushing odds later into 2027; FT "Anflopic bodes badly for OpenAI's IPO prospects"; Bloomberg "OpenAI Tells Staff to Target Revenue as North Star Before IPO"; Yahoo 12-05 "leaping blind into its IPO"; Crunchbase lists OpenAI among 15 companies to watch for a 2027 IPO. Delay = opposite of a firm date → no rule (a)/(b).
+- STILL NO PUBLIC S-1 (confidential draft 2026-06-08). 12-04/05: WSJ revenue miss vs internal targets, annualized revenue ~$50B "wall", funding target cut to ~$20B, valuation ~$1.25T, IPO delayed to 2027, prediction markets pushing later into 2027. No firm date → no rule (a)/(b).
 
-## Melt-up / market context (Fri 2026-12-04 close)
-- SMH 440.79 (prev 469.17), 52wH 671.83 / 52wL 338.06 → -34% off high (deep drawdown, NOT stretched).
-- QQQ 654.41 (52wH 762.86, -14%), SPY 728.08 (52wH 781.62, -7%) — modest weekly pullback.
-- BTC-USD $45,870 (prev 43,018), 52wH 97,860 / 52wL 40,863 → -53% from high, bounced off ~52w-low zone (40,864). Recent path 59,621 → 58,868 → 52,761 → 45,358 → 43,018 → 45,870.
-- Signature intact: ANT ripping to new post-IPO highs while BTC bleeds near 52w lows and SMH sits -34% off its high = rotation into mega-IPO paper / late-cycle distribution tell. Not an action trigger under the rules.
+## Market / melt-up context (Mon 2026-12-07 intraday vs Fri 12-04 close)
+- TSLA 362 (-11.8%) on merger collapse; NVDA 129.9 (-6.5%); SMH 421.3 (-4.4%, 52wH 671.83 → -37% off high); QQQ 645.8 (-1.3%); SPY 723.4 (-0.6%); BTC ~$47.2k (+1.9%, 52wL 40,863).
+- IMPORTANT correction to prior runs: the Yahoo 5-min chart "prevClose" is stale (points to 12-03), producing false -10%/-13% daily prints. Use the 1d series close of 12-04 as the true prior close.
+- SMH/QQQ/SPY are NOT stretched — they are in a broad drawdown (SMH -37% off high). The one stretched thing is ANT mega-IPO paper (+43% vs IPO) and the mega-IPO/merger narrative itself. This is distribution/de-risking, not melt-up extension → stays defensive (trim, tighten stops, raise cash).
 
 ## Notes / tooling
-- 2026-12-06: web_search (DuckDuckGo) returned provider_error on ALL 3 queries (4th consecutive day) → fell back to Google News RSS sweeps (6 queries: per-company 14d, Anthropic pricing 14d, SpaceX 7d, SpaceX lockup 14d, OpenAI 3d). RSS works.
-- Yahoo v8 chart (query1, User-Agent Mozilla) WORKS for SPCX, ANT, SMH, BTC-USD, QQQ, SPY. CNBC quote API still blocked (Akamai).
+- 2026-12-07: web_search (DuckDuckGo) provider_error on ALL 3 queries (5th consecutive day) → fell back to Google News RSS (Anthropic 14d, OpenAI 14d, SpaceX lockup 14d, SpaceX earnings 7d, SpaceX/Tesla merger 2d) + SEC EDGAR submissions API for CIK 1181412 + Yahoo v8 chart (1d and 5m).
+- Google News RSS redirect links do NOT resolve via curl (empty body). Instead: use SEC EDGAR (data.sec.gov/submissions/CIK##########.json works; Archives/*.htm text works) and Yahoo v8 chart.
+- Yahoo quoteSummary/quoteSearch need a crumb → blocked. stockanalysis.com → 403. CNBC quote API blocked.
