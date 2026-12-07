@@ -51,3 +51,5 @@ Build foundation to understand AI deeply enough to direct AI systems (as per Seb
   - Week 7 focus: NVIDIA - GPU computing (developer.nvidia.com/training)
 - 2026-11-30 → week 40 → cycle position 8 → *Deep Dives* (Week 7-8 block)
   - Week 8 focus: Meta - PyTorch (ai.meta.com/resources)
+- 2026-12-07 → week 41 → cycle position 1 → *Foundations* (Week 1-2 block)
+  - Week 1 focus: Google AI - AI fundamentals (grow.google/ai)
