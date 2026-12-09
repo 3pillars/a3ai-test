@@ -1,34 +1,33 @@
 # IPO Top-Signal Monitor — State
 
-Last run: 2026-12-08 (Tue) 07:05 PST
+Last run: 2026-12-09 (Wed) 07:05 PST
 Last alert sent: 2026-12-07 (SpaceX/Tesla merger terminated via 8-K + Dec 8 lockup expiry imminent)
-Result 2026-12-08: NO ALERT — nothing met rule (a)/(b)/(c). New but non-qualifying item: Reuters exclusive 12-08 (five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility) — affects index inclusion timing, NOT an IPO date/price/valuation, so no trigger.
+Result 2026-12-09: NO ALERT — nothing met rule (a)/(b)/(c). Anthropic already trading (since 11-19); no new price range/firm date/final valuation. OpenAI still no public S-1. SpaceX: Dec 8 lockup expiry passed, no extreme move (+0.36%).
 
 ## SpaceX (SPCX, Nasdaq) — CIK 1181412
-- Still trading. Price 2026-12-08 ~10:04 ET: $130.745, +1.99% vs 12-07 close. No extreme move (not a rule-c trigger).
-- 8-K 2026-12-07 (acc 0001628280-26-077534, Item 8.01, CFO Bret Johnsen): Tesla merger evaluation DISCONTINUED — no agreement on price/terms, special committee dissolved, SpaceX stays standalone (Reuters/WSJ/NYT/CNBC/Bloomberg 12-07). Already alerted 12-07 — do not re-alert.
-- LOCKUP: main 180-day expires AFTER CLOSE TODAY Tue 2026-12-08 → Wed 12-09 is the first fully-unlocked session. ~800M shares freed (Yahoo Finance 12-07 "SpaceX IPO Lockup Ends Dec. 8, Freeing Nearly 800 Million Shares"); ~$105.8B of value affected. Musk tranche 2027-06-12. Already flagged 12-07 → not new. Next watch: actual unlock supply hitting tape + Q4/FY earnings date (still unknown; Q3 print was 2026-10-20).
-- 8-K 2026-12-04 (acc 0001628280-26-077444, Item 2.03): Master Equipment Lease w/ Apollo-affiliated lessor — up to ~$51.3B GPU pods, ~$43.6B rent, ~$7.7B upfront. Off-balance-sheet AI-datacenter obligation.
-- NO new EDGAR filings since 12-07 8-K (checked submissions API 12-08 07:05).
-- Other noise: Barron's "How SpaceX Stock Still Can Add $30 After Merger Terminated" (12-08); Tesla -10.4% post-deal-collapse selloff (Inc 12-08); Trump Accounts free-share push (Fortune/Motley Fool 12-08).
+- Trading 2026-12-09 ~07:05 PT: $135.61, +0.36% (recovered back to ~IPO price $135). No extreme move → no rule (c).
+- LOCKUP: main 180-day expired after close 2026-12-08 (first fully-unlocked session 12-09). ~800M shares / ~$105.8B freed. Already flagged 12-07 → not new. Musk tranche 2027-06-12.
+- EDGAR: NO new filings since 8-K 2026-12-07 (0001628280-26-077534, Tesla merger discontinued). Latest: 8-K 12-04 (Apollo GPU lease ~$51.3B), 13G/A 11-16.
+- No Q4/FY2026 earnings date announced yet (Q3 print was 2026-10-20; ABC article on "first-ever earnings report" is retrospective). Watch for earnings-date announcement.
 
 ## Anthropic (ANT, Nasdaq) — CIK 2130357
-- Already trading since 2026-11-19; priced 11-18 @ $83.00. No new price range / firm date / final valuation → no rule (a)/(b).
-- Price 2026-12-08 ~10:04 ET: $111.57, -3.55% vs 12-07 close (~119.1) — still ~+34% over the $83 IPO price, off the 52wH ~128.27.
-- NEW 12-08: Reuters exclusive — five US state leaders want to DELAY Anthropic's index entry, citing SpaceX volatility (also The Defiant 12-08 "Five States Seek Delay in Anthropic's Index Additions"). Affects the ~12/21 Nasdaq-100 inclusion (~$12B passive demand) and is a mild negative for the mega-IPO complex — but it is NOT a firm IPO date/price/valuation, so it does NOT satisfy rule (b). Watch for a decision (delay vs proceed) and the actual inclusion date.
-- Other 12-08 coverage (retrospective/noise): Trefis "Why Anthropic's IPO Hasn't Lifted Amazon Stock"; Yahoo "Anthropic stock may be nearing a valuation ceiling" (strategist); Nasdaq "Largest IPO in History — what happened to earlier investors"; Motley Fool "up 40% since IPO"; MoneyLion "mega-IPO history"; Digg "IPO guided toward top of range, ~$1T chatter" (retrospective recap of the Nov 18 pricing, not a new valuation).
-- Known: lock-up expiry ~12/21; Nasdaq-100 inclusion ~12/21. EDGAR: last filing 12-01 (Form 4); no new filings 12-08.
+- Already trading since 2026-11-19 (priced 11-18 @ $83.00, ~$8.1B/$81B raise). 2026-12-09: $117.92, +0.96% (~+42% vs $83). Near all-time area; Barron's "Why Anthropic Stock Could Hit Some Trouble Above $120".
+- Dec 21 Nasdaq-100 inclusion still on track; five-state push to delay (Reuters exclusive 12-08) unresolved — affects index timing, not an IPO date/price → no rule (b).
+- Dec 14 referenced repeatedly in media ("Should You Buy ANT Before Dec. 14?") — appears to be a lock-up/dates milestone, NOT a new IPO date/price/valuation → no trigger.
+- Headline "$1.7 Trillion Value" = current market cap at $118, not a new final IPO valuation → no trigger.
+- EDGAR: last filing 2026-12-01 (Form 4); then 8-K 11-25, 424B4/FWP 11-19. No new S-1/424B amendments.
+- Other: Claude encryption curbs announcement (small headline); CFO sold $75M stock; $1B California income tax boost; $107B "raised" references = IPO proceeds recap.
 
 ## OpenAI
-- STILL NO PUBLIC S-1 (confidential draft 2026-06-08). 12-07/08: WSJ — revenue misses internal targets, annualized revenue ~$50B wall, funding target cut to ~$20B, valuation ~$1.25T, IPO delayed to 2027; prediction markets pushing later into 2027 (CNBC 12-08); Barron's "OpenAI and Other IPOs to Watch in 2027"; SoftBank's $64.6B OpenAI stake structure (Yahoo 12-08); prediction market giving Altman 13% odds on super-voting shares (Crypto Briefing 12-08). No firm date → no rule (a)/(b).
+- STILL NO PUBLIC S-1 (confidential draft 2026-06-08). 12-08/09: WSJ revenue misses internal targets, ~$50B revenue wall, funding target cut to ~$20B, valuation ~$1.25T, IPO delayed to 2027; Brockman: 2027 "most likely"; AI/neocloud/chip stocks sold off on the revenue-miss report. No firm date, no public filing → no rule (a)/(b).
 
-## Market / melt-up context (Tue 2026-12-08 ~10:04 ET)
-- SPCX 130.75 (+1.99%); ANT 111.57 (-3.55%); TSLA 356.54 (-3.15%); NVDA 130.97 (+0.08%); SMH 423.64 (+0.08%); QQQ 647.19 (+0.47%); SPY 722.80 (+0.23%); BTC ~$46.7k (-0.9% 24h).
-- Still NOT a melt-up extension: SMH -37% off its 52wH (~672), QQQ/SPY flat-to-down. Broad tape is a de-risking/drawdown phase, so the top-signal framing stays "distribution" not "euphoria extension". The only stretched things remain ANT paper (+34% vs $83 IPO) and the mega-IPO narrative itself.
-- Positioning reminder: stay defensive (trim, tighten stops, raise cash); do NOT chase.
+## Market / melt-up context (2026-12-09 ~07:05 PT / pre-market-open quotes)
+- SPCX 135.61 (+0.36%); ANT 117.92 (+0.96%); TSLA 357.40 (-2.00%); NVDA 131.89 (+1.56%); SMH 430.87 (+1.88%); QQQ 653.93 (+0.65%); SPY 726.89 (+0.35%).
+- Still NOT a melt-up extension: SMH ~-36% off 52wH (~672), QQQ/SPY flat. Broad tape remains de-risking/drawdown phase → framing stays "distribution", not euphoria extension.
+- Positioning reminder: defensive (trim, tighten stops, raise cash); do NOT chase.
 
 ## Notes / tooling
-- 2026-12-08: web_search (DuckDuckGo) provider_error on ALL 3 queries (6th consecutive day) → fell back to Google News RSS (14d + 2d windows for Anthropic/OpenAI/SpaceX) + SEC EDGAR submissions API (CIK 1181412 SpaceX, CIK 2130357 Anthropic).
-- Yahoo v8 chart now returns HTTP 429 "Too Many Requests" (was working 12-07); stooq q/l path now 404s; stockanalysis.com /api/quotes → 400; CNBC quote API blocked.
-- WORKING quote source today: Nasdaq REST api "https://api.nasdaq.com/api/quote/<SYM>/info?assetclass=stocks" (or =etf for SMH/QQQ/SPY) with browser UA. Also Coinbase: api.coingecko.com simple/price for BTC.
-- Google News RSS redirect links do NOT resolve via curl (empty body). Use headlines/titles + EDGAR + Nasdaq API.
+- 2026-12-09: web_search (DuckDuckGo) provider_error on ALL 3 queries (7th consecutive day) → fell back to Google News RSS (14d/7d/5d/3d/1d windows) + SEC EDGAR submissions API (CIK 1181412, CIK 2130357).
+- WORKING quote source: Nasdaq REST api "https://api.nasdaq.com/api/quote/<SYM>/info?assetclass=stocks|etf" with browser UA (keyStats.52wH field empty → use lastSalePrice + percentageChange).
+- Yahoo v8 chart 429; stooq 404; stockanalysis 400; CNBC blocked.
+- Google News RSS redirect links do NOT resolve via curl (empty body) → use headlines/titles + EDGAR + Nasdaq API.
