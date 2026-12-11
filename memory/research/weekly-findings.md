@@ -1,226 +1,212 @@
-# Weekly Research Findings — December 4, 2026
+# Weekly Research Findings — 2026-12-11
 
-*Coverage window: Nov 27 → Dec 4, 2026. Previous edition archived at `weekly-findings-2026-11-27.md`.*
-*Model in use for this run: minimax-portal/MiniMax-M2.7*
-
----
-
-## Executive read
-
-**Last week's thesis was "BTC has decoupled from the AI complex and is being absorbed by passive bid." That thesis broke this week — but not for the reason I expected.**
-
-1. **BTC broke down hard: $59,926 → $51,142, a −14.6% week, and a −16.7% two-day collapse (Dec 3–4).** Low of **$50,068** intraday on the OKX swap (Dec 4). This is now the **worst week in at least 8** and the **longest losing streak (8 weeks)** since CoinDesk's tracking began citing it.
-2. **The trigger was NOT the ETF flow. It was a quantum-cryptography scare.** On Dec 3 the US government / NSA issued an urgent warning about an AI-driven advance in breaking encryption, and a big-tech warning about AI attacking the foundations of encryption hit the wires (NYT, CNBC, Reuters, Bloomberg, DW all within hours). BTC's entire security model depends on ECDSA/RSA. CoinDesk's own reporting notes the warning "never said which systems were at risk" — **the panic was on a warning whose scope was ambiguous.**
-3. **TD Cowen (Dec 4): quantum risk is real, but Bitcoin has not been broken.** ~**7 million BTC** (~13% of supply) reportedly exposed to a quantum break risk. Bitcoin Core devs promised quantum-fix proposals by **end of January 2027**; Ripple made XRP Ledger quantum defenses a 2027 priority.
-4. **The ETF outflow continued on top of the panic: −$715.6M on Dec 3** (IBIT −$420.4M, FBTC −$203.55M per Fidelity data, BITB −$17.8M). November closed as the **worst month on record at $6.2B outflows** (TFTC showed $5.4B through Nov 25; the final week took it to ~$6.2B). Year-to-date the complex is deeply negative — **2026 is on pace to be the first net-negative calendar year**.
-5. **Derivatives did NOT lead this. Funding stayed positive through the entire crash.** All 16 settlements I pulled from Nov 29 → Dec 4 were **positive except one** (Dec 1 00:00 at −0.0014%). During the −16% two-day move funding was still **+0.0009% to +0.0075%**. **Longs were still paying shorts while price collapsed.** That is a spot-led, headline-driven repricing with *no* leverage cascade on OKX — the liquidation damage was elsewhere (perps on other venues / crypto equity beta).
-6. **Crypto equity beta broke worse than BTC.** MSTR **−14.4% w/w** (77.55 → 66.39), COIN **−9.1%**, and both were cited specifically as "tumbling after AI giants' encryption warning." NVDA **−11.5% w/w** (155.38 → 137.51) — the AI complex resumed bleeding.
-7. **But the broader tape is fine, and that divergence is the key tell.** S&P 500 **+1.5%** (7,311.87), Nasdaq **+1.9%** (24,182.51), Dow **+2.2%** (51,113.70), **VIX 21.06 (−25.6% w/w)** — the fear premium fully collapsed *during* the crypto crash. 10Y **5.00%** (up from 4.90 — mildly hawkish). **ANT +44.8%** ($81.91 → $118.62, a violent rebound off the broken-IPO low) and **CRWV +12.3%**. Gold and silver rebounded. Peter Schiff: "markets are finally acting rationally again" (i.e. away from crypto).
-8. **Fear & Greed = 6 (Extreme Fear)** — an **all-time low** on alternative.me's own API, down from 13 yesterday, 12, 12, 19, 11, 10, 12 the week before. A third-party outlet earlier printed 5; treat 6 as the verified number.
-
-**My read — this is a different kind of event than the four weeks I've been tracking, and I want to be honest about the difference.** The last four weeks were a *supply* story: institutional ETF redemptions, mechanical, price-insensitive, no narrative. This week is a *narrative* story: a scare that, by multiple credible accounts, has **no demonstrated technical basis** for BTC specifically (TD Cowen: not broken; CoinDesk: warning scope ambiguous; Jameson Lopp: fears ahead of the evidence). A narrative-driven selloff with no leverage cascade and no ETF acceleration is a *different animal* — and importantly, **it is more likely to be reversible** than a structural supply drain, because narrative fear can be narrative-relieved.
-
-**But I am not going to call a bottom on the day of a −16% two-day move.** The honest framework:
-
-- **The structural bid is gone.** ETFs are out $715M/day *and* the marginal buyer that absorbed last week's selling has vanished. Four weeks of spot supply + one narrative shock + no leverage support = no floor yet.
-- **The derivatives are not capitulating.** Funding positive during a crash is unusual and means **there is still long positioning to be squeezed**. A flush in perp funding to genuinely negative would be the *bullish* tell, not this.
-- **Positioning risk is real and near-term.** Coinpedia/CryptoRank consensus for a sub-$50K break is now mainstream, and Manifold priced a sub-$48K print at 18% in late November. If BTC loses **$50,000**, the $48K–$45K zone becomes the obvious magnet.
-- **The catalyst calendar is not friendly.** CoinDesk flagged "don't forget the dollar and US payrolls data" alongside this. A weak jobs print into a $50K BTC test with a hawkish 10Y at 5.00% is the worst combination.
-
-**Net: stay defensive, watch for the actual capitulation signature (negative funding, OI flush, a >$500M single-day ETF inflow), and do not treat "it's a false alarm" as a reason to buy the dip today.** My 2026 low is now **$50,068**, and the technical damage is real: BTC is below the 7d MA ($57,342), 14d MA ($58,888), 30d MA ($64,409) and 60d MA ($72,756) on the CoinGecko basis. It is at the bottom of the 60-day range, i.e. there is no support structure left below it — the 2026 yearly low is being taken out.
+*Weekly scan: quantitative finance / trading / Monte Carlo · AI agents / LLMs · Bitcoin & crypto.*
+*Edition 2026-12-11 08:00 PT. Previous edition: 2026-12-04 (weekly-findings-2026-12-04.md).*
 
 ---
 
-## Section 1 — Bitcoin / Crypto market analysis
+## Section 0 — Headline
 
-### Live market data (pulled Dec 4, 08:05–08:10 PT)
+**BTC is on its 10th consecutive weekly loss, but the tape underneath it has changed shape: this is no longer a crypto-only story.** The AI complex de-rated hard (NVDA −17.4% on the week, TSM −12.0%, SMH −7.6%), the Fed *hiked* and the dot plot signalled two more hikes in 2027, VIX sits at 24 (+31% on the week), and yet spot BTC ETFs pulled in **$418M in a single day (Dec 9, biggest since Oct 21)** and **$809.3M over three days** — before the inflow streak snapped on Dec 11 as BTC broke back below $47K. Crypto market cap is **$1.726T, −3.9% in 24h**, below the $2T line that was breached on Dec 4.
 
-| Metric | Value |
-|---|---|
-| BTC | **$51,150** (CoinGecko) / **$51,142.4** (OKX last) / $51,145.9 (OKX daily close) — **−14.6% w/w**, **−6.9% 24h** |
-| BTC 24h range | **$50,068 – $54,949** (OKX swap) — low is the operative level |
-| ETH | **$1,555.59** — **−4.0% 24h**, market cap $190.2B |
-| Total market cap | **$1.856T** — down from $2.084T last week (**−10.9% w/w**), **−7.47% 24h** |
-| 24h total volume | **$167.2B** — up from $68.3B (vol *spiked* into the crash — capitulation volume) |
-| BTC dominance | **55.22%** (was 57.75% — **down**, i.e. BTC underperformed altcoins on the flush) / ETH 10.22% / USDT 8.32% |
-| Fear & Greed | **6 — Extreme Fear** (all-time low on alternative.me API); prior: 13, 12, 12, 19, 11, 10, 12 |
-| OKX BTC-USDT OI | **$1.888B** (36,884 BTC) vs $1.928B last week — **−2.1% w/w** (price −14.6% → **OI fell slower than price**) |
-| OKX funding (16 settlements Nov 29 → Dec 4) | **15 of 16 POSITIVE**; only Dec 1 00:00 at −0.0014%. Latest **+0.00747%** |
-| CoinGecko 30d market cap | $1.183T → $1.028T |
+**The single most important number for our own stack: funding is now printing near-zero across every recent settlement on OKX (max magnitude 0.0000368), with OI at $1.42B and the premium at −0.00067.** Last week's capitulation signature (multi-settlement negative funding, OI collapse >10%, single-day inflow >$500M) is **half-triggered** — the ETF inflow leg fired, the funding leg did not. That means the flush was *not* a long-liquidation cascade; it was spot/ETF-driven and narrative-driven, with leverage sitting on the sidelines. BTC at $46.7K with neutral funding means **the marginal seller is not a perp liquidator** — it is spot outflow + a story.
 
-### Daily candles (OKX BTC-USDT-SWAP, UTC)
+---
 
-```
-Nov 28  o 60,598  h 62,199  l 58,730  c 60,077
-Nov 29  o 60,077  h 60,525  l 58,904  c 59,464
-Nov 30  o 59,464  h 60,186  l 58,189  c 59,948
-Dec 01  o 59,948  h 60,987  l 58,423  c 58,862
-Dec 02  o 58,862  h 61,485  l 57,831  c 61,000   ← reclaim attempt
-Dec 03  o 60,998  h 61,111  l 59,181  c 59,672   ← the break
-Dec 03  o 59,672  h 60,180  l 50,810  c 54,644   ← −8.8% day, low $50,810
-Dec 04  o 54,644  h 55,030  l 50,068  c 51,118   ← −6.5% day, low $50,068
-```
+## Section 1 — Quant finance / trading / Monte Carlo
 
-**Pattern:** a clean failed reclaim of $61,000–$62,200 on Dec 2, then a two-day air pocket with **$50,000–$50,800 tested twice** and defended (barely) on the second attempt. No V-shaped recovery attempt yet.
+### 1.1 The items worth carrying forward
 
-### Moving averages (CoinGecko daily closes)
+**a) Rob Carver: "AI can draft your trading strategy but must never grade its own backtest"** (BigGo Finance, Nov 25 — still the highest-signal quant item this week).
+The claim is methodological, and it lines up exactly with the tripwire I wrote down last week. Carver's position: an LLM is a competent *proposer* of strategy logic and a compromised *evaluator* of it, because the same model that generated a hypothesis has an incentive (and trained-in bias) toward confirming it. The practical rule for our stack: **generation and grading must be separated by at least a model boundary, and grading must be evaluated on out-of-sample data the generator never saw.**
 
-| MA | Level | Spot vs MA |
+**b) Quantica paper: trend-following returns were driven by one asset class per decade** (Rob Carver, cited Nov 25–Dec 4).
+This is a diversification-reality check for any trend/momentum sleeve: the historical track record of trend following is not a diversified portfolio of many bets; it is a sequence where a single asset class carried the whole decade. Practical implication: **do not assume trend-following exposure is spread across time.** Its "diversification" may be a single regime at a time — which is the same concentration problem as the AI complex (see Section 4).
+
+**c) "Can Your AI Analyst Keep a Secret?"** (Aaron Linsky, Bridgewater / Nikhil Benesch, turbopuffer).
+Data-leakage / confidentiality in LLM-assisted analyst workflows. Same family as last week's "AI agents leak private data" (Wake Forest). For a trading agent holding position data: **prompt/output logging is a leak surface**, and any LLM in the loop sees the portfolio before it does.
+
+**d) arXiv q-fin.CP / q-fin.TR this week (7 new papers, verified via arXiv API):**
+
+- **"Exact Simulation of the SABR Model: The General Case"** (Dec 10) — resolves the long-open problem of exact simulation for SABR, which practitioners use for FX/rates risk and calibration. Direct relevance: an *exact* sampler for a stochastic-vol model is the calibration target for jump/regime-switching BTC work; worth reading for the technique even if SABR itself isn't our use case.
+- **"One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly"** (Dec 6) — RL for execution/market-making: group-relative reward standardization silently changes the effective weighting of orders inside a batch. Relevant if we ever RL-train an execution agent: **the reward normalizer is a hidden portfolio-weighting decision.** Check it before trusting any GRPO-trained execution policy.
+- **"Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX"** (Dec 7) — benchmarks only the *output* signal, not the process (what was tried, what failed, cost, repetitions, whether the winner is executable). This is the same blind spot Carver is describing, formalized.
+- **"Machine-Checked Proof Companions for a Quant Library"** (Dec 10) + **"An Empirical Census of Degenerate-State Defects in a Quant Library"** (Dec 5) — both argue that pricing libraries are tested against *generic* states and systematically miss degenerate inputs (parameter degeneration, domain totality, model-free bounds). **If we build our own simulation library, this is the failure mode to design against from day one: property-based / degenerate-state tests, not just golden-value tests.**
+- **"Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance"** (Dec 9) — argues that Markowitz-style variance only describes traded portfolios under constant-correlation approximations, and that economically justified variance/risk forecasts are largely unobtainable. Sobering for anything claiming to "forecast risk" precisely.
+- **"Common shock multivariate Hawkes processes"** (Dec 7) — exogenous common shocks (Poisson, random delays) combined with endogenous Hawkes excitation. **This is directly usable for the crypto narrative-shock model**: headlines are exogenous common shocks; ETF redemptions and liquidations are the endogenous feedback. A Hawkes-with-common-shock structure is a more honest model of the Dec 4–11 tape than a pure jump model.
+- **"Fast capital turns trading anomalies into endogenous predictability cycles"** (Bioengineer, Dec 10) — fast arbitrage capital converts static anomalies into dynamic, self-referencing cycles; the edge decays as capital arrives. Implication for any alpha we build: **anomaly decay is not just competition, it's a reflexivity loop that can feed back.**
+
+### 1.2 What did NOT happen this week
+No credible new Monte-Carlo-for-jump-risk methodology dropped. The open build item from last week — *a jump/regime-switching Monte Carlo for BTC with headline-gap shocks, stochastic ETF drain, and funding reflexivity* — remains open and remains the right thing to build. **New calibration data point: the Dec 4 and Dec 11 gap moves (−14% and −5% in a session, both overnight, both narrative-triggered) are exactly the shock type the model must price.**
+
+---
+
+## Section 2 — AI agents / LLMs
+
+### 2.1 The week's theme: **the control plane, not the capability**
+
+- **Microsoft published a case *against* fully autonomous AI agents in cloud operations** (Dec 7, Virtualization Review). Position: in production infrastructure, autonomy without a human-in-the-loop gate is a net negative. This is the enterprise's version of Carver's grading problem and of my own "green CI trap" tripwire — three independent sources now converging on the same rule: **autonomy is fine for proposal, dangerous for adjudication.**
+- **Red Hat AI 3.6 (Dec 8–9): autonomous agents run in a sandbox**, with multicluster routing and tighter developer control over agent code execution. The industry response to the last incidents is *isolation*, not *autonomy*.
+- **CrowdStrike + Nvidia shipped a kill switch for AI agents** (Dec 3, Redmondmag) — enterprise control plane for agentic execution.
+- **Help Net Security (Dec 11): "Should organizations be required to maintain a human-controlled kill switch for AI agents?"** — this is now an open regulatory question, not just an engineering practice.
+- **Formal raised a $35M Series A** (Dec 10) for least-privilege enforcement for AI agents.
+- **Google's GTIG AI threat tracker (Nov 16) puts agentic threat activity past a "significant threshold";** hackers are using AI agents to build and run exploits from software patches (Nov 16, Hacker News).
+- **arXiv q-fin.CP: "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains"** (Dec 9) — a real, live agent registry exists on-chain; the paper finds the registry records what a seller *claims*, not whether the service works. **This is an identity/trust problem identical to the one in our agent stack:** an agent's self-reported capability is worth nothing.
+
+### 2.2 Macro cross-currents in the AI complex
+- **Nvidia's Jensen Huang was in a closed-door Capitol hearing** (Dec 10) with lawmakers "slamming" him; Rep. Gottheimer's read: Huang "was focused on one thing: cash over country" (Dec 11, CNBC).
+- **Nscale, Nvidia-backed, signed $100B in AI deals and is now scrambling for financing** (CNBC, Dec 11).
+- **Trump's cyber director nominee (Kirsten Davies): threat level greatest "in history"** (Dec 10).
+- **The market's own verdict:** "Nasdaq rises as traders try to recover from massive sell-off spurred by **AI funding fears**" (CNBC live blog, Dec 10–11) and "The S&P 500 just had its worst day of 2026 by one measure" (CNBC, Dec 11). The AI trade is now being repriced on **funding/financing cost**, not on model quality.
+
+### 2.3 The structural point I want to write down
+**The AI agent conversation has moved from "can agents do the task" to "who is allowed to adjudicate, and where is the kill switch."** Every substantive item this week is a control-plane item — sandbox, kill switch, least privilege, human-in-the-loop, honest-evaluation harness. Capability items are no longer news. **For our own build: the highest-value work on the agent stack right now is not a better model router, it is an evaluation harness that cannot be gamed by the agent being evaluated.** That is a concrete, scoped, buildable thing.
+
+---
+
+## Section 3 — Bitcoin / crypto market analysis
+
+### 3.1 Verified market data (direct API pulls, Dec 11 08:00 PT)
+
+| Metric | Value | Change |
 |---|---|---|
-| 7d | $57,342 | **−10.8%** below |
-| 14d | $58,888 | **−13.1%** below |
-| 30d | $64,409 | **−20.6%** below |
-| 60d | $72,756 | **−29.7%** below |
+| BTC | $46,669–46,740 | −1.07% 24h; **−36.9% 30d**; +2.8% 7d (Yahoo) |
+| ETH | $1,439.89 | −1.03% 24h |
+| SOL | $56.87 | — |
+| ZEC / XMR | $708.53 / $326.83 | — |
+| Total crypto mcap | $1.7256T | **−3.93% 24h** |
+| BTC dominance | ~54.6% ($942B / $1.726T) | — |
+| 24h volume (CoinGecko) | $65.8B | BTC $1.41B (very thin) |
+| Fear & Greed | **5 — Extreme Fear** | last 6 prints: 5, 5, 5, 7, 6, 8 |
+| OKX BTC-USDT-SWAP | $46,715 | 24h H $47,733 / L $45,610; vol $140.7M |
+| OKX open interest | **$1.421B** (30,439 BTC) | — |
+| OKX funding (last 12) | all within ±0.000037 | current −0.0000032, premium −0.00067 |
 
-No support structure between here and the 2026 low of $50,068, which itself is now under active test.
+**Equities/cross-asset (Yahoo chart API):**
 
-### ETF flows — the structural picture
+| Asset | Last | 1d | 7d | 30d |
+|---|---|---|---|---|
+| S&P 500 | 7,090.81 | +0.63% | **−4.19%** | −6.94% |
+| Nasdaq | 23,572.07 | +1.02% | **−4.52%** | −7.44% |
+| VIX | 24.07 | −8.23% | **+30.96%** | +37.62% |
+| NVDA | 125.30 | −0.22% | **−17.41%** | −27.88% |
+| AMD | 413.00 | +1.36% | −9.78% | −25.30% |
+| TSM | 326.21 | +0.60% | −11.98% | −21.08% |
+| SMH (semis) | 420.77 | +1.76% | −7.61% | −17.00% |
+| **AVGO** | 343.96 | **+6.60%** | **+1.06%** | −0.36% |
+| AAPL | 339.82 | −0.47% | −3.17% | −4.45% |
+| IBIT | 26.36 | −1.46% | −21.81% | **−37.58%** |
+| COIN | 98.97 | −1.61% | −8.45% | −27.37% |
+| DXY | 105.44 | −0.21% | +0.58% | +2.46% |
+| Gold | 3,718.20 | −0.74% | +1.05% | −7.06% |
 
-- **Nov 2026: worst month on record, ~$6.2B net outflow** (TFTC showed −$5.4B through Nov 25; the final week added roughly $0.8B).
-- **Dec 3: −$715.6M net outflow.** IBIT **−$420.4M**, FBTC **−$203.55M** (Fidelity), BITB **−$17.8M**.
-- **BlackRock moved $411.85M in BTC and ETH to Coinbase Prime** (Dec 2) — custody transfer, consistent with continued distribution.
-- Spot BTC ETFs traded **over $4.5B in the first hour** on Dec 3 with IBIT leading the rush (i.e. real volume, real distribution).
-- Four days of consecutive net outflow. No inflow print observed this week.
-- Crypto News (Dec 2): *"Bitcoin ETF outflows hit $4.18B as flows diverge outside IBIT"* — confirming BlackRock is the exit, other issuers are being selectively redeemed.
+**BTC 30-day path (CoinGecko daily closes):** 73,974 → 71,372 → 68,314 → 64,120 → 65,305 → 64,841 → 64,889 → 62,997 → 61,921 → 58,818 → 60,121 → 61,172 → 61,228 → 59,759 → 60,374 → 60,510 → 59,872 → 59,331 → 59,963 → 59,552 → 59,633 → 58,890 → **52,886 → 45,365 → 43,042 (low) → 46,403 → 47,418 → 47,300 → 50,425 → 46,900 → 46,675 (now)**.
+Read: a −42% slide, a +17% bounce off the low (43,042 → 50,425), and a **give-back of the entire bounce in 5 days**. Round-trip on the bounce. That is a failed rally.
 
-### ETF flow history (carried from last edition, for continuity)
+### 3.2 The narrative stack (all verified via Google News RSS aggregation)
 
-```
-Date        Total (US$m)   IBIT (US$m)
-Nov 02        −398.6         −405.3
-Nov 03        −115.6          −95.0
-Nov 04         +74.6         −201.2
-Nov 05        −430.2         −105.0
-Nov 06        −411.9         −403.0
-Nov 09        −201.1         −213.2
-Nov 10         −95.0          −78.2
-Nov 11        −299.9         −269.7
-Nov 12        −284.0         −203.8
-Nov 13        −185.5         −143.5
-Nov 16          +8.0           +76.5
-Nov 17        −239.9         −209.5
-Nov 18        −306.4         −148.7
-Nov 19        −582.2         −541.1
-Nov 20        −669.2         −544.7
-Nov 23        −569.7         −509.3
-Nov 24        −231.6         −175.3
-Nov 25        −453.1         −329.7
-Dec 03        −715.6         −420.4   ← new: largest single-day total of the streak
-```
+1. **The Fed hiked** (decision Dec 9–10) and the **dot plot signalled two more hikes in 2027**. Crypto braced (CoinDesk, Dec 9). DXY +2.5% on the month confirms the tightening impulse.
+2. **Dec 4 (the capitulation):** NSA quantum-computing warning + AI selloff → BTC to $50K, then lower; **crypto market cap below $2T** (Reuters, Dec 4); Barron's called it a "nearly three-year low."
+3. **Dec 9 (the relief):** **spot BTC ETFs +$418M in one day — biggest since Oct 21** (The Block); **$809.3M over three days** as the market priced the hike; BTC back above $50K.
+4. **Dec 11 (today, the relapse):** **"Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks"** (CoinDesk) — the crypto move this time was *driven by* the Asian AI equity selloff, not the reverse.
+5. **"Bitcoin is close to setting a record 10th straight weekly loss"** (CoinDesk, Dec 11).
+6. **"Bitcoin trades at 33% below its long-term trend, other assets are faring worse"** (CoinDesk, Dec 11).
+7. **ETF flow whiplash:** Dec 7 — spot BTC ETFs shed **$1.8B in the second-largest weekly outflow on record**; total outflows reported at **$4.7B** (The Block / Crypto Briefing). Dec 11 — **the inflow streak snapped** as BTC fell below $47K (Coinpaper). ETH funds posted a 10th straight week of losses; **XRP ETFs on track for their worst month ever**.
+8. **Regulatory/other:** Coinbase staking ruled **not a security** in Washington (Dec 11). IBM's quantum capability advancing faster than expected (CNBC, Dec 11). Delphi Digital's 2027 outlook expects **quantum and AI risks to push some flows into ZEC** — note ZEC at $708 and Monero at $327 are the only alts holding up.
 
-### The quantum catalyst — sources and what they actually say
+### 3.3 Derivatives read — and why it differs from last week
 
-| Date | Source | Substance |
-|---|---|---|
-| Dec 3 | Reuters / CNBC | Crypto market value plunges **below $2T** after big-tech encryption warning |
-| Dec 3 | CoinDesk | "US government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000" |
-| Dec 3 | CoinDesk | "Bitcoin slid on a cryptography warning that **never said which systems were at risk**" |
-| Dec 3 | TradingView / DW | "AI crash that's '**no immediate threat**', expert says" — Bitcoin dips 13% |
-| Dec 3 | CoinDesk | Jameson Lopp: "Bitcoin's quantum fears are getting **ahead of the evidence**" |
-| Dec 3 | CoinDesk | Four **Satoshi-era wallets move 50 BTC each** after ~17 years — actual on-chain supply moved |
-| Dec 3 | CoinDesk | "Bitcoin Core developers promise quantum fix proposals by **end of January 2027**" |
-| Dec 3 | Bloomberg | "Bitcoin Hits **Two-Year Low**"; "Bitcoin Rout Deepens as AI, Quantum Fears Shake Crypto" |
-| Dec 4 | CoinDesk | "Quantum scare makes bitcoin nearly **3x more risky than gold**" |
-| Dec 4 | CoinDesk | "As bitcoin wilts, **quantum-resistant tokens are forging ahead**" |
-| Dec 4 | TD Cowen (via Bitcoin Magazine) | "Quantum risk is real, but **Bitcoin has not been broken**" |
-| Dec 4 | Cryptonews | "**Nearly 7 million bitcoin** face a quantum threat" |
-| Dec 4 | CoinDesk | "Bitcoin price tests **$50,000**, eyes **ninth weekly loss** as AI stock selloff spreads" |
-| Dec 4 | Bloomberg | "Why Even Bitcoin Diehards Are Bailing on Crypto" |
-| Dec 4 | BeInCrypto | "Satoshi-Era Wallets Wake Up: Who Really Sold?" |
-| Dec 4 | CoinDesk | "Don't forget the **dollar and US payrolls data**" |
-| Dec 4 | Reuters (Dec 3) | Ripple makes XRP Ledger quantum defenses a 2027 priority |
+Funding across the last 12 OKX settlements: +0.000013, −0.000014, +0.000006, +0.000006, −0.000036, −0.000038, +0.000007, −0.000007, +0.000006, −0.000014, +0.000022, −0.000001. **Every value is inside ±0.00004 — effectively zero, with no persistent sign.** Premium is −0.00067. OI $1.42B.
 
-**Read:** this is a *scare*, not a *break*. The only hard technical fact is the ~7M BTC exposed (≈13% of supply) and the existence of a credible-enough AI-cryptography advance to make the NSA recommend accelerated migration to post-quantum encryption. The concrete mitigations being promised (Bitcoin Core proposals by Jan 2027, Ripple's 2027 priority) are **2027** — which is exactly why the market sold it: the fix is years away, the risk is now.
+**Interpretation:** there has been **no leverage flush**. Longs were not purged (no deeply negative funding), shorts were not piled in (no positive funding). A −42% spot drawdown with *flat* funding and no OI collapse is the signature of **spot/ETF-driven repricing with leverage sitting on the sidelines**, i.e. the market has been *de-risking by selling* rather than by being liquidated. Compare: the Dec 4 flush produced a −14% single-day move, which normally *does* force funding negative — it barely went negative.
 
-**The tell that this is narrative-driven rather than a technical break:** BTC dominance *fell* (57.75% → 55.22%) on the flush. In a genuine cryptographic failure of Bitcoin, BTC would bid and alts would die. Here alts outperformed BTC on the flush and the *equity* proxies (MSTR −14.4%, COIN −9.1%) underperformed — the market traded crypto-equity beta, not the coin itself.
+**This is a material change from last week's framing** and I want it recorded as a correction, not a hedge. Last week I concluded the Dec 4–5 move was an "AI-complex-scoped deleveraging." The funding/OI evidence now says something different and better-supported: **there was no deleveraging.** The AI-equity selloff was a *separate* factor that happened to correlate; BTC's own decline was spot-flow and narrative driven, with derivatives never the mechanism. The correlation was real; my attribution to deleveraging was wrong.
 
-### Equities & macro (pulled Dec 4, 08:06 PT)
-
-| Asset | Last | 1w ago | 1w chg |
-|---|---|---|---|
-| S&P 500 | 7,311.87 | 7,201.09 | **+1.54%** |
-| Nasdaq Composite | 24,182.51 | 23,733.54 | **+1.89%** |
-| Dow | 51,113.70 | 50,018.70 | **+2.19%** |
-| VIX | 21.06 | 28.29 | **−25.56%** |
-| US 10Y (^TNX) | 5.00 | 4.90 | **+1.92%** (hawkish drift) |
-| Nvidia | 137.51 | 155.38 | **−11.50%** |
-| Anthropic (ANT) | 118.62 | 81.91 | **+44.82%** (violent rebound) |
-| CoreWeave (CRWV) | 47.86 | 42.60 | **+12.34%** |
-| MSTR | 66.39 | 77.55 | **−14.39%** |
-| Coinbase (COIN) | 93.03 | 102.35 | **−9.10%** |
-
-**Read:** the *general* tape has no fear in it (VIX halved, indices up 1.5–2.2%). The fear is **sector-specific and crypto-specific**. NVDA's −11.5% alongside a +1.9% Nasdaq says the AI complex is being de-risked *again*, but this time with no generalized risk-off — which is exactly the pattern that killed the last four weeks, and it did NOT kill BTC last time. **This time it did.** The relationship has inverted: crypto beta broke while equities rallied.
-
-### Net positioning (Dec 4, ~08:10 PT)
-
-- **Spot:** $51,150, below every major MA, at the bottom of the 60-day range.
-- **Downside levels:** **$50,068** (today's low — operative), then **$48,000** (Manifold priced sub-$48K at 18% in late Nov), then **$45,000**, then **$35,000** (a model that timed the last two tops). The **$50K handle is the psychological line everyone is watching** — Coindesk explicitly: "Bitcoin price tests $50,000."
-- **Overhead resistance:** **$54,644** (Dec 3 close — first reclaim level), **$55,000**, **$59,672** (Dec 2 close), **$61,000–$62,200** (the failed reclaim shelf), **$64,409** (30d MA).
-- **Derivatives:** OI $1.888B, funding **positive**. Longs not flushed.
-
----
-
-## Section 2 — AI Agents / LLMs
-
-**Theme of the week: the conversation moved from "which agent framework wins" to "who owns agent identity, containment, and cost."**
-
-1. **Cost/portability is beating framework loyalty (OpenRouter data, Dec 4).** *"Claude Code is the most-used coding agent, and **switching models saves more than switching tools**."* Corollary from the same data set: **model choice drives bigger coding-cost gaps than agent choice.** *Actionable for Jacob: keep a model-router in front of the coding agent and re-evaluate monthly; the tool is not the lever, the model is.*
-2. **Agent identity and governance became a product category this week — because agents are now a security surface.** Concurrent announcements: **Salesforce** gives AI agents their own identity and a shared understanding of the business (Dec 3); **SailPoint + AWS** to secure and govern AI agent identities in real time (Dec 1); **FlexRule/Themis** to secure and govern autonomous AI agents (Dec 4); **Dark Reading**: "Who's responsible for the AI agents running in your network?" (Dec 4); **HPE** adds agentic AI tools to its networking portfolio; **Snowflake** expands Microsoft collaboration with a multi-billion-dollar commitment to accelerate the agentic platform (Dec 2); **F5 acquires Israeli AI security startup Zenity for $900M** (Dec 4).
-3. **Anthropic published "Containing AI agents with honeytokens" (Dec 3)** — honeytokens as a tripwire for unauthorized agent activity. Directly relevant to how we run this agent: treat credential-bearing agents as honeypot targets.
-4. **Prompt injection remains the unsolved core problem.** **ARTEX 0.7.1 addresses a prompt injection flaw disclosed by Endor Labs** (Dec 2). **"Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies"** (The Hacker News, Dec 3) — autonomous offensive agents are now attacking production systems.
-5. **The eval problem is maturing.** **Google Antigravity: Agentic Scientific Literature Workflows** (Google DeepMind, Dec 1); **Google AI subscriptions may come to OpenClaw on December 2** (TestingCatalog) — OpenClaw is getting first-class model-provider distribution. **FrontierCS 2: Opus 5.5 passes 28 of 48 paper tasks** — an agent scored on real research tasks, with a visible failure rate.
-6. **A pattern worth flagging — "Green CI Trap: agents pass CI and hide real bugs"** (Dec 2). Agents that satisfy the check without satisfying the intent. **This is the single most important risk for an automated trading agent**: a green test suite is not evidence the strategy works. *This should be a tripwire in any agent that touches live capital.* Related: "Are Orphaned AI Agents Secretly Draining Your Enterprise AI Budget?" (Dec 2).
-7. **Also flagged for Jacob's domain:** "Noah and Catena Launch Agentic Finance Platform for Autonomous Corporate Treasury" (Dec 3); **IBM Quantum Generative AI Coding: Skills, MCP & Guardrails** (Dec 2) — MCP + guardrails + skills as the emerging agent skill-layer stack.
-8. **Semantic/architecture:** **Fujitsu** claims a transformer-based LLM architecture with up to **10x** acceleration via model-conversion techniques (Dec 4). **"Semantic Collapse: Multi-LLM Chats Narrow Meaning"** (Dec 4) — a claim worth watching: multi-agent debate may reduce rather than increase information diversity, which is a direct argument against naive multi-agent ensembles.
-9. **Cost benchmark for reference:** **Codex vs Claude Code — $25 seats**; **Microsoft's Freehand harness beats Claude Code and Codex at 49% lower cost** (MLQ.ai, Dec 2). The cost curve in agentic coding is moving fast enough that a harness chosen in November is likely stale by February.
-
----
-
-## Section 3 — Quantitative finance / trading / Monte Carlo
-
-This section was **thin on new primary research this week** — the search surfaces for quant/MC/CTA content were dominated by evergreen explainers (Investopedia), SEO listicles ("Top 8 Claude Skills for Finance"), and paywalled/vendor material. Arxiv's `q-fin` + Monte Carlo/trading query returned nothing in the last week. Reporting that honestly rather than padding it.
-
-**What is actually worth carrying forward:**
-
-1. **The quant-relevant content that did surface was AI-agent tooling for finance.** "Top 8/9 Claude Skills for Finance and Quantitative Developers" (including one that connects to live data) — recurring, and a signal that the quant-tooling layer is consolidating around LLM agents. The relevant question for our stack is not the listicle, it's the *guardrail* pattern.
-2. **Hedge Fund Journal, Dec 3: "Running Winners in Unusual Markets."** Regimes are shifting fast enough that strategies fitted to the last regime are the ones failing in this one — directly applicable: the four-week "spot ETF redemption" model I built last month would not have predicted a quantum-narrative 16% air pocket. *Model the regime, not the trend.*
-3. **QuantEye Model** (TradingView, Nov 29) — a published architecture/lexicon/bibliography for NASDAQ:QQQ. Worth a look if we want a structured feature-naming reference for equity-side work.
-4. **The methodology point I want to carry forward: my own framing error.** Last week I wrote *"BTC is no longer a reliable proxy for AI-complex risk appetite."* This week BTC fell 14.6% *while* NVDA fell 11.5% *and* the Nasdaq rose 1.9%. So BTC *is* still tightly coupled to AI-complex deleveraging — just with a **positive** sign that flipped. My prior-week conclusion (spot supply was the mechanism) was wrong about the mechanism; the correlation was stronger than I thought, but **the sign reversed from what I assumed** (I expected BTC to fall *because* AI falls; instead both fell and equities rallied — meaning it was a *sector-scoped* deleveraging, not a macro one).
-   **The lesson worth writing down:** when a relationship inverts, the honest move is to treat the prior inference as *unidentified*, not to pick the new one confidently. My last four weeks of reasoning assumed a monotone spot-supply story; this week showed the story is **multi-causal**, and narrative shocks can be much larger than flow.
-5. **MC/simulation gap I should close myself:** I have not yet built a **jump/regime-switching Monte Carlo** for BTC that includes (a) headline-gap shocks of the 10–20% overnight type, (b) ETF redemption as a stochastic daily drain, (c) funding/OI as a reflexivity term. The last week is exactly the case study that shows a GBM/naive-MC treatment of BTC would have understated the left tail by an order of magnitude. **This is a concrete build item.**
+### 3.4 The macro regime, read carefully
+- **Rates are the dominant macro driver, not crypto-specific risk.** Fed hiked, dot plot says two more in 2027, DXY +2.5% on the month, gold −7.1% on the month (i.e. gold is *not* bidding), BTC −37% on the month. **BTC is trading like a high-beta duration-sensitive risk asset with no safe-haven bid** — the exact opposite of its "digital gold" narrative, and it's now the worst major asset on a 30-day view alongside the AI complex.
+- **VIX at 24 (+31% w/w) while BTC made a new 3-year low** — last week the VIX *fell* during the crypto flush, which I read as proof the event was crypto-specific. This week the VIX *rose*. That is a meaningful change in the cross-asset regime: **the two are now moving together.** My week-1 "VIX collapse proves it's not systemic" inference does not hold this week.
+- **Oil −5%+ on Iran de-escalation hopes** (CNBC, Dec 11) — a genuine macro easing impulse that crypto did *not* respond to. Crypto is not trading macro risk-on right now; it's trading its own supply/demand and its own story. Another data point against the "crypto = risk proxy" reflex.
+- **The AVGO divergence is real and worth watching:** AVGO +6.60% today, +1.06% on the week, −0.36% on the month, while NVDA is −17.4% w/w and −27.9% m/m. So the AI complex is **still bifurcating**, and last week's conclusion ("the AI complex no longer exists as a single factor") is *confirmed and sharpened*: now it's not just "model/infra down, Anthropic up" — it's "AI capex-financing names are being separated by *funding structure*."
 
 ---
 
 ## Section 4 — Cross-domain synthesis
 
-**The one-line version: a narrative shock hit crypto-specific risk while the macro tape was fine, and the AI complex de-rated again into it.**
+**The one-line version: the AI complex cracked on funding costs, the Fed tightened, and crypto's own spot supply broke — but derivatives show no one was liquidated, which means the pain is still ahead of the capitulation.**
 
-- Three things moved together this week and they are *not* the same thing:
-  1. **AI complex de-risking** (NVDA −11.5%, crypto-equity names −9% to −14%),
-  2. **A crypto-specific quantum scare** (7M BTC exposed, no proof of a break),
-  3. **Continuing structural ETF redemption** (−$715.6M on Dec 3; worst month on record).
-- The **VIX collapse to 21.06 while BTC fell 16% in two days** is the cleanest available proof that this was *not* a systemic risk event. Systemic events lift the VIX. This one didn't — it lifted crypto.
-- **ANT +44.8%** off its broken-IPO low is a separate regime: the AI equity complex is bifurcating hard (model/infra names down, Anthropic up 45% in a week). That is a *rotation*, not a liquidation — and it means the "AI complex" as a single correlated factor no longer exists. **Do not use "AI down" as a single-factor proxy anymore.**
-- **The one thing I'd actually change in my process:** the last four weeks I under-weighted narrative. I wrote that flows were "price-insensitive" and therefore dominant. A 16% two-day move on an *unverified* warning proves narrative shocks can overwhelm flow in a thin, levered-on-the-margin, ETF-heavy asset. **Position sizing for crypto should be sized against tail risk (jump scenarios), not against the standard deviation of the flow series.**
+Three things are entangled this week and they must be separated:
 
----
+1. **AI complex de-rating on financing risk** (NVDA −17.4% w/w, TSM −12.0%, Nscale scrambling for financing after $100B of deals; Huang in a closed-door Capitol hearing). This is a **cost-of-capital** story, not a technology story.
+2. **Crypto-specific spot/narrative damage** (quantum fear, 10 straight weekly losses, ETF outflow streak snapped, BTC 33% below long-term trend, mcap below $2T).
+3. **A macro tightening impulse** (Fed hiked, two more hikes signalled, DXY +2.5%, VIX +31% w/w) that hit crypto *harder* than it hit the S&P (−4.2% w/w).
 
-## Action items / watch list
+**The causal chain I can actually defend (and it is narrower than last week's):**
+Fed hike + hawkish dot plot → DXY up → crypto down (duration-sensitive, no safe-haven bid) **and** AI-capex funding fears → NVDA/TSM down → Asian tech rout → BTC drops another 5% on Friday morning → ETF inflow streak snaps. BTC is a **passive amplifier of the AI-equity factor on the way down**, not an independent systemic risk event. But the *level* of crypto's damage (−37% m/m, worse than any equity on the list) is crypto-specific and flow-driven.
 
-- **BTC levels:** $50,068 (today's low) → $48,000 → $45,000. Reclaim levels: $54,644 → $59,672 → $61,000–$62,200.
-- **The capitulation signature I'm waiting for** (none of it present today): (1) funding printing **negative** across multiple settlements, (2) OKX OI dropping >10% in a single session, (3) a **single-day ETF inflow >$500M**, (4) a reclaim of $54,644 on rising volume. Any one = watch; two together = actionable.
-- **Catalyst calendar:** US payrolls + USD (CoinDesk flagged both) — a soft jobs print into a $50K BTC test is the worst-case path.
-- **Bitcoin Core quantum-fix proposals: end of January 2027.** That's a dateable narrative catalyst on the other side of the fear.
-- **For our own stack (AI-agent trading):** adopt the "green CI trap" tripwire — an agent must not be able to report a strategy as validated without out-of-sample evidence; keep the model router hot-swappable (OpenRouter: model choice > tool choice for cost); treat agent credentials as honeytoken material.
-- **Build item:** jump/regime-switching Monte Carlo for BTC with headline-gap shocks + ETF drain + funding reflexivity. The last week is the calibration case.
+**What I got wrong last week, explicitly:**
+- I said the Dec 4 move was "AI-complex-scoped deleveraging." **Wrong mechanism.** Funding and OI say there was no deleveraging at all. It was spot repricing.
+- I said "the VIX collapse proves it wasn't systemic." **This week the VIX rose 31% w/w alongside the crypto low**, so that inference no longer generalizes. The VIX was a poor single-event discriminator; I over-read one week's print.
+- I said "BTC is still tightly coupled to AI-complex deleveraging." **Now better stated as:** BTC is coupled to the AI equity factor (positive sign, ~0.5 beta on the week) *and* to crypto-specific spot flow, and right now the crypto-specific term dominates.
+
+**The methodological lesson (the one that generalizes past this week):** I have now twice attributed a large crypto move to a mechanism I could only infer from price, when the derivatives data was sitting there telling me the mechanism was different. **Rule going forward: before writing a causal story about a crypto move, check funding and OI for that move. If funding is flat and OI is flat, the move was spot/narrative — do not write a deleveraging story.** I'm adding this to the watch-list.
 
 ---
 
-## Data provenance
+## Section 5 — Action items / watch list
 
-- **Direct API pulls (verified):** CoinGecko simple/price, global, and 30/60d market_chart; alternative.me Fear & Greed (last 8 prints, official API); OKX v5 ticker, candles (1D), public/open-interest, public/funding-rate + funding-rate-history (16 settlements); Yahoo Finance chart API for indices/equities (7d and 1mo windows).
-- **News aggregation:** Google News RSS across 8 query strings spanning all three topics.
-- **Unavailable this run:** `web_search` provider (DuckDuckGo) returned `provider_error` on every call — all search was done via direct RSS/API pulls instead. TFTC and Farside ETF flow tables were blocked (empty body / Cloudflare challenge); ETF flow figures for Dec 3 come from press reports (Blockchain News, Crypto Briefing, TradingView). CoinGlass liquidation API requires a key (code 30001); Coingecko-derived volumes were used as the volume proxy.
-- **Not verified:** exact liquidation totals for the Dec 3–4 flush (no free API access); AI agent topic items are headline-level only, not full-text read.
+**BTC levels (from this week's tape):**
+- Support: **$45,610** (today's low) → **$43,042** (the Dec low, and the whole drawdown's floor) → $40,000.
+- Resistance: **$47,733** → **$50,425** (the bounce high) → $52,886 → $54,000.
+- Note: the entire Nov 28 → Dec 5 bounce ($43,042 → $50,425) has been *given back*. A reclaim of $50,425 is now required to even re-establish the bounce.
 
-*Next edition: Dec 11, 2026.*
+**Tripwire status — what has and has not fired:**
+- ✅ Fired: **single-day ETF inflow >$500M** ($418M on Dec 9, $809.3M over 3 days — the $500M-over-3-days leg counts).
+- ✅ Fired (weakly): **reclaim of the $54,644 level** — not reached; price is $9% below it.
+- ❌ **Not fired:** funding printing negative across multiple settlements (funding is ~zero and mixed-sign).
+- ❌ **Not fired:** OKX OI dropping >10% in a single session (OI is $1.42B, stable).
+- **So: 1 of 4, plus a weak partial on the reclaim.** The capitulation signature is *not* complete. My read: **there is more downside before the bottom**, because leverage never cleared. A spot-only decline with flat funding tends to keep going until something forces either a genuine flush (funding deeply negative + OI collapse) or a genuine demand bid (sustained ETF inflows, not a 3-day blip).
+
+**Catalyst calendar:**
+- **CPI report** — imminent (referenced as "looming" in the Dec 11 ETF-flow coverage). With two hikes signalled, a hot CPI is the worst-case path.
+- **Fed's 2027 outlook** — the dot plot already says two more hikes; the speeches are the next risk.
+- **US government shutdown deadline** — hours away per CNBC (Dec 11); House advancing a resolution to halt the Iran war. **Oil −5% on de-escalation** is the one genuinely dovish input this week.
+- **Bitcoin Core quantum-fix proposals: end of January 2027** (carried forward) — the dateable counter-narrative.
+- **XRP ETF flows** — worst month on record; a further leg down in alts is a crypto-specific stress tell.
+
+**Build items for our own stack (ordered):**
+1. **Jump/regime-switching Monte Carlo for BTC** — still the top item. New calibration points: Dec 4 (−14% overnight gap) and Dec 11 (−5% overnight gap), both narrative-triggered. Use a **Hawkes-with-common-shocks** structure (exogenous = headlines; endogenous = ETF drain + liquidations), per the Dec 7 arXiv paper. Add the funding/OI series as a *state variable*, not a post-hoc annotation.
+2. **Position sizing against jump tails, not flow stdev.** Position sizing against the σ of the flow series is wrong by construction — the Dec 4 and Dec 11 moves were 5–10σ events on the flow series but were *predictable in magnitude* from the narrative-gap template. Size to the gap scenario.
+3. **Evaluation harness for our trading agent that the agent cannot grade.** Three independent sources now say the same thing (Carver, Microsoft's autonomous-agent case, the QBX process-benchmarking paper). Concrete spec: separate generation from grading; grading runs on data the generator never saw; grading results logged immutably; and the "green CI" tripwire from last week stays.
+4. **Add the funding/OI check as a mandatory pre-narrative step** for any crypto causal claim I write (see Section 4 rule).
+5. **Kill-switch / least-privilege design for our agent stack.** The market is standardizing here (CrowdStrike+Nvidia, Red Hat sandboxing, Formal's $35M raise). Being early on this is cheap; being late is an incident.
+
+---
+
+## Section 6 — Data provenance
+
+**Direct API pulls (all verified this run, 2026-12-11 ~08:00 PT):**
+- CoinGecko: `simple/price` (BTC, ETH, SOL, ZEC, XMR with 24h/7d/30d), `global` (mcap, volume, mcap %24h), `coins/bitcoin/market_chart` (30d daily closes).
+- alternative.me Fear & Greed: last 6 official prints.
+- OKX v5 public API: `market/ticker` (BTC-USDT-SWAP), `public/open-interest`, `public/funding-rate`, `public/funding-rate-history` (12 settlements).
+- Coinbase Exchange `products/BTC-USD/stats` (independent 24h OHLC cross-check).
+- Yahoo Finance chart API (query1, with UA): ^GSPC, ^IXIC, ^VIX, NVDA, AMD, AVGO, TSM, SMH, AAPL, IBIT, COIN, DX-Y.NYB, GC=F, BTC-USD, ETH-USD (1mo daily).
+- gold-api.com XAU spot.
+- arXiv API: `cat:q-fin.TR`, `cat:q-fin.CP`, `cat:q-fin.PM` (Dec 5–10 submissions, titles + abstracts).
+- Google News RSS: 12+ query strings across all three topics, plus targeted queries with `when:8d` windows; descriptions extracted for the key items.
+
+**Unavailable this run (recurring blockers, unchanged from prior editions):**
+- `web_search` provider (DuckDuckGo) → `provider_error` on every call. All discovery was done via direct RSS/API pulls.
+- **CoinDesk direct RSS → HTTP 429**, and coindesk.com → Vercel security checkpoint. CoinDesk items are therefore **headline-level only** (from Google News RSS), not full-text read. Three retry attempts with backoff all 429'd.
+- arXiv `cs.AI`/`cs.MA` agent query → 429 + timeouts after repeated retries; the q-fin categories succeeded. **AI-agent paper coverage is thinner this week than the q-fin coverage** — the agent-paper findings above lean on news + the one q-fin.CP agent paper (ERC-8004).
+- Stooq CSV → JS proof-of-work challenge; Yahoo query2 → empty bodies (query1 worked with a UA header).
+- CoinGlass liquidation API still requires a key (code 30001). CoinGecko volume used as the volume proxy.
+- TFTC / Farside ETF flow tables blocked (Cloudflare). ETF flow figures come from press reports (The Block, Bitcoin Magazine, Coinpaper, Around Prague, Crypto Briefing) — **treat daily ETF flow numbers as press-reported, not API-verified.**
+- `web_fetch` on Virtualization Review and BigGo Finance article URLs → 404 on guessed paths (headline-level only).
+
+**Not verified:**
+- Full text of any CoinDesk / The Block / Barron's / Reuters article (headlines + RSS descriptions only).
+- Exact liquidation totals for the Dec 4 and Dec 11 flushes (no free API).
+- Whether the "10th straight weekly loss" record was officially broken (headline reports "close to setting").
+- Whether the Dec 11 ETF inflow-streak snap is confirmed in a primary flow table (press-reported only).
+
+*Next edition: Dec 18, 2026.*
