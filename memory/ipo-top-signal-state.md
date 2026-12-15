@@ -1,37 +1,48 @@
 # IPO Top-Signal Monitor — State
 
-Last run: 2026-12-14 (Mon) 16:40 PST
+Last run: 2026-12-15 (Tue) 07:00 PST
 Last alert sent: 2026-12-07 (SpaceX/Tesla merger terminated via 8-K + Dec 8 lockup expiry imminent)
-Result 2026-12-14 16:40: NO ALERT — nothing met rule (a)/(b)/(c).
-- Anthropic: already trading since 2026-11-19. 12-14 headlines = analyst initiations (BMO $150 PT, Jefferies/Brent Thill $165 top pick), "shares fall/rise ahead of Tuesday's IPO lockup expiry" (303M shares), quiet-period end / Wall Street goes all-in, Nasdaq-100/QQQ inclusion effective ~12-21, Motley Fool "Dec. 15 could be a huge day". NO new price range, NO firm date, NO new final valuation → no trigger. The 303M-share lockup event (Tue 2026-12-15) was already recorded in the 2026-12-11 state → secondary-market supply event, not an IPO date/price/valuation → no trigger.
-- OpenAI: STILL no public S-1. 12-14 items = Bloomberg "OpenAI IPO Tops Wall Street's Wish List After Blockbuster Year", BI "Investors... racing for the exit", Motley Fool/Nasdaq "Could Be the Biggest IPO of 2027", The Decoder "misses nearly all November targets while still eyeing a 2027 IPO". BI 12-11 "eyes early 2027 IPO" = window, not a firm date. No trigger.
-- SpaceX: SPCX $146.01 (-0.58% on 12-14), ~8% above $135 IPO price. Not an extreme move. No new lockup (main 180-day already expired 2026-12-08, flagged 12-07; Musk tranche 2027-06-12). No FY2026 earnings date announced. 12-14 "closes $44 billion Nvidia processor deal" appears in TradingView/other weekly recaps but there is NO corresponding EDGAR 8-K after 2026-12-07 (only Form 4 on 12-11) and it is not one of rule (c)'s enumerated triggers (lockup expiry / first earnings / extreme move) → not alerted; keep an eye out if an 8-K appears.
+Result 2026-12-15 07:00: NO ALERT — nothing met rule (a)/(b)/(c).
+
+- Anthropic: ALREADY TRADING since 2026-11-19 (priced 11-18 @ $83.00). 12-15 headlines: "Anthropic stock is 48% above its IPO price as shares unlock" (Opening Bell Daily 12-15 04:49 PT), "Banks That Underwrote Anthropic IPO Start Coverage With Buy Ratings" (12-15 05:15 PT), "SpaceX and Anthropic Mask a Tough Year for IPOs" (12-15 04:43 PT). The 303M-share lockup expiry (Tue 2026-12-15) was ALREADY recorded in the 12-11 state → not re-alerted (secondary-market supply event, not an IPO date/price/valuation). No new price range, no firm date, no new final valuation → no trigger.
+- OpenAI: STILL NO PUBLIC S-1. 12-15 items: Chinese ad agencies enlisted to lift ChatGPT revenue ahead of IPO (NYT / 24-7 Wall St / Startup Fortune / Proactive, 12-15), 21Shares debuts OpenAI Pre-IPO ETP (12-15), 21Shares "OpenAI valuation: what $1.25 trillion asks investors to believe" (12-15) — the $1.25T figure is the ALREADY-KNOWN reported valuation, not a new confirmation — "Is the AI IPO Boom Fading? OpenAI and DeepSeek Will Test It in 2027" (Yahoo 12-15). Window remains H1 2027 (BI 12-11, TradingView 12-12, Incrypted 12-14). No public S-1, no firm date → no trigger.
+- SpaceX: no new catalyst in the 12-15 feeds (only "SpaceX and Anthropic Mask a Tough Year for IPOs" commentary). Main 180-day lockup already expired 2026-12-08 (flagged 12-07); Musk tranche 2027-06-12. No earnings-date 8-K. Price $148.65 (+1.16%) = not an extreme move → no trigger. Still watching the $44B Nvidia processor deal for a confirming 8-K (only Form 4 so far).
 
 ## SpaceX (SPCX, Nasdaq) — CIK 1181412
-- Trading since 2026-06-12 @ $135 IPO price. Last price 2026-12-14: $146.01 (-0.58%).
-- LOCKUP: main 180-day expired after close 2026-12-08 (~797.6M shares / ~$105.8B freed). Flagged 2026-12-07 → NOT new. Musk tranche 2027-06-12. No further unlock inside window.
-- EDGAR latest: Form 4 2026-12-11, 8-K 2026-12-07 (merger termination), 8-K 2026-12-04, 8-K 2026-11-06. No earnings-date 8-K yet.
+- Trading since 2026-06-12 @ $135 IPO price. Last price 2026-12-15: $148.65 (+1.16%).
+- LOCKUP: main 180-day expired after close 2026-12-08 (~797.6M shares). Flagged 2026-12-07 → NOT new. Musk tranche 2027-06-12. No further unlock inside window.
+- EDGAR latest: 2026-12-11 4 0001104659-26-136663
+2026-12-07 8-K 0001628280-26-077534
+2026-12-04 8-K 0001628280-26-077444
+2026-11-16 SCHEDULE 13G/A 0001213900-26-120715
+2026-11-13 SCHEDULE 13G/A 0001426012-26-000007
+2026-11-06 8-K 0001628280-26-071689
 - Rule (c) status: no extreme move, no new lockup, no earnings date. Nothing new.
 
 ## Anthropic (ANT, Nasdaq) — CIK 2130357
-- ALREADY TRADING since 2026-11-19. Priced 11-18 @ $83.00 (424B4 11-19), ~$8.1B raise. Last price 2026-12-14: $125.54 (+1.98%) — new post-IPO highs area, ~+51% vs IPO price.
-- EDGAR 2130357 latest: Form 4 2026-12-01, 8-K 2026-11-25, 424B4/FWP/S-8 2026-11-19. No new prospectus/amendment → no new price range or final valuation.
-- 12-14 items (no trigger): BMO initiates at $150 PT; Jefferies (Brent Thill) top pick $165; lockup-expiry-day coverage (303M shares, expires Tue 2026-12-15 — already recorded 12-11); Wall Street coverage launch as quiet period ends; QQQ/Nasdaq-100 inclusion effective ~12-21; Business Insider "Wall Street's bullish Anthropic coverage"; Is Anthropic Overvalued (Yahoo 12-14); The Defiant "Shares Rebound Ahead of IPO Lockup Release".
-- Prior 12-11/12-12 items already logged: Reuters Russell reshuffle (12-11), Reuters Amodei catastrophic-risk assessment (12-11), Tom Brown gifting shares to ~20M kids (Axios/Fortune 12-11), revenue-is-the-metric VC piece (12-13), AI model hiding reasoning (12-14).
+- ALREADY TRADING since 2026-11-19, priced 11-18 @ $83.00 (424B4 11-19), ~$8.1B raise. Last price 2026-12-15: $148.65 (+1.16%).
+- EDGAR 2130357 latest: 2026-12-01 4 0002158002-26-000003
+2026-11-25 8-K 0001628280-26-075973
+2026-11-23 4 0001997244-26-000005
+2026-11-23 4 0001221820-26-000005
+2026-11-23 4 0002158120-26-000003
+2026-11-23 4 0002157947-26-000004
+- No new prospectus/amendment → no new price range or final valuation.
+- 12-15 items (no trigger): lockup-expiry-day coverage (48% above IPO price), underwriting banks launch coverage with Buy ratings, "Mask a Tough Year for IPOs" piece.
+- Prior items already logged: analyst initiations (BMO $150, Jefferies/Thill $165 top pick 12-14), Russell reshuffle (12-11), Amodei catastrophic-risk assessment (12-11), Tom Brown gifting shares (12-11), $60B cash-burn forecast (12-14), Nasdaq-100 inclusion effective ~12-21, quiet-period end / coverage launch, "valuation ceiling" strategist piece (12-08), Reuters exclusive: 5 US state leaders want to delay ANT index entry (12-08).
 
 ## OpenAI
-- STILL NO PUBLIC S-1 (confidential draft 2026-06-08). No firm date. 2027 (early 2027) remains the reported window — BI 12-11, The Decoder 12-12, Brockman 12-09/12-10.
-- 12-14 items (no trigger): Bloomberg "OpenAI IPO Tops Wall Street's Wish List After Blockbuster Year"; BI "Investors... racing for the exit"; Motley Fool + Nasdaq "OpenAI Could Be the Biggest IPO of 2027"; The Decoder "misses nearly all November targets while still eyeing a 2027 IPO".
-- Carried forward: funding target cut to ~$20B at ~$1.25T valuation (FT/Reuters 12-01); Nov revenue ~20% short of internal targets (WSJ/CNBC/Guardian 12-04) → AI/chip/neocloud sell-off; CFO Friar trust/monetization (Axios 12-04); "North Star" revenue memo (Bloomberg 12-04); "lean into the pressures" (CNBC 12-04); Crunchbase/Barron's 2027 watchlists; DeepSeek $250B Shanghai IPO (competitor, 12-10); Nscale pushed IPO to 2027 (Bloomberg 12-03).
+- STILL NO PUBLIC S-1 (confidential draft 2026-06-08). No firm date. H1 2027 remains the reported window.
+- 12-15 items (no trigger): Chinese ad firms (3 named) for ChatGPT overseas ads ahead of IPO; 21Shares OpenAI Pre-IPO ETP + valuation note ($1.25T = already known); "Is the AI IPO Boom Fading?"; NYT on private-startup wealth effect.
+- Carried forward: funding target cut to ~$20B at ~$1.25T valuation (FT/Reuters 12-01); Nov revenue ~20% short of internal targets (WSJ/CNBC/Guardian 12-04); "North Star" revenue memo (Bloomberg 12-04); CFO Friar trust/monetization (Axios 12-04); OpenAI staffing IPO roles at $325K salaries (BI 12-10); Brockman: IPO most likely 2027 (12-10); reports OpenAI looking for a replacement for Sam Altman (12-10); DeepSeek $250B Shanghai IPO (12-10); Nscale pushed IPO to 2027 (Bloomberg 12-03).
 
-## Market / melt-up context (as of 2026-12-14 19:37 ET quotes)
-- SPCX $146.01 (-0.58%); ANT $125.54 (+1.98%); SMH $419.75 (+1.23%).
-- Still NOT a melt-up extension: SMH remains far below ~$672 52wH (~-38%); tape in distribution phase, not euphoria extension. Framing stays "distribution".
+## Market / melt-up context (2026-12-15 07:00 PT pre-market)
+- SPCX $148.65 (+1.16%); ANT $128.495 (+4.29%); SMH $416.44 (+0.38%).
+- Still NOT a melt-up extension: SMH remains far below ~$672 52wH; tape in distribution phase, not euphoria extension. Framing stays "distribution".
 - Positioning reminder: defensive (trim, tighten stops, raise cash); do NOT chase.
 
 ## Notes / tooling
-- 2026-12-14 16:40: web_search (DuckDuckGo) still unreliable → used Google News RSS only (14d, 3 queries in one exec: Anthropic IPO / OpenAI IPO / SpaceX lockup expiry). All three returned usable items.
-- Google News RSS rate-limits (HTTP 429) on rapid successive requests → fetch sequentially with sleep between queries; the 3-query loop in one exec worked this run (no 429).
-- Google News RSS redirect links do NOT resolve via curl → use headlines/titles; pair with Nasdaq REST quote API + SEC EDGAR submissions API (CIK 1181412, 2130357) when price/filing detail is needed.
-- WORKING quote source: Nasdaq REST api "https://api.nasdaq.com/api/quote/<SYM>/info?assetclass=stocks" (ETFs: assetclass=etf). keyStats.52wH empty → use lastSalePrice + percentageChange.
+- 2026-12-15 07:00: Google News RSS only (14d, 3 queries in one exec loop: Anthropic IPO / OpenAI IPO / SpaceX lockup expiry). All three returned usable items (42 / 100 / 100). No 429.
+- web_search (DuckDuckGo) still unreliable → not used.
+- WORKING quote source: Nasdaq REST api "https://api.nasdaq.com/api/quote/<SYM>/info?assetclass=stocks" (ETFs: assetclass=etf).
 - EDGAR: "https://data.sec.gov/submissions/CIK##########.json" with browser UA; latest filings list gives quick new-filing check.
