@@ -53,3 +53,5 @@ Build foundation to understand AI deeply enough to direct AI systems (as per Seb
   - Week 8 focus: Meta - PyTorch (ai.meta.com/resources)
 - 2026-12-07 → week 41 → cycle position 1 → *Foundations* (Week 1-2 block)
   - Week 1 focus: Google AI - AI fundamentals (grow.google/ai)
+- 2026-12-14 → week 42 → cycle position 2 → *Foundations* (Week 1-2 block)
+  - Week 2 focus: DeepLearningAI - Neural Networks & Deep Learning (deeplearning.ai)
