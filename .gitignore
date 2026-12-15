@@ -9,3 +9,6 @@ big2
 old_big
 small1
 sub/nested_big
+
+# Node compile cache (transient, regenerated each run)
+.openclaw/tmp/
