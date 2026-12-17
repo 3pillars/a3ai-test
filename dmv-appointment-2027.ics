@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenClaw//DMV Appointment 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dmv-appointment-c769c908@openclaw.local
+DTSTAMP:20261217T175500Z
+DTSTART;TZID=America/Los_Angeles:20270222T083000
+DTEND;TZID=America/Los_Angeles:20270222T093000
+SUMMARY:DMV Driver's License Appointment #270520334
+LOCATION:3665 Flora Vista Ave., Santa Clara, CA
+DESCRIPTION:DMV Driver's License Appointment #270520334\n\nDate: Monday, February 22, 2027 at 8:30 AM\nAddress: 3665 Flora Vista Ave., SANTA CLARA\n\nIMPORTANT - complete the required application BEFORE you check in:\nhttps://s.qmtc.io/RMX2ON5h\n\nConfirmation code (from the online application): C769-C908\nConfirmation sent to xiujuanchen5523@gmail.com\n\nTo cancel: dmv.ca.gov/appointments\n\nReminder fires 2 days before - use it to finish the pre-check-in application and confirm the time and address.
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:DMV appointment in 2 days (Feb 22, 8:30 AM) - finish the pre-check-in application: https://s.qmtc.io/RMX2ON5h
+END:VALARM
+END:VEVENT
+END:VCALENDAR
