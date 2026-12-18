@@ -1,0 +1,33 @@
+Daily Debate Briefing - December 18, 2026
+================================
+MARKETS: Dow up 3rd day (winning week); Brent ~$90; gold on 2nd straight weekly fall; BTC $45,324 (-0.3%).
+
+Story 1: Iran hits 8 tankers in a day; strikes widen beyond Hormuz
+PRO: The target set is the tell. Hitting gas, cargo and even livestock carriers turns a nuclear dispute into an insurance problem - no charterer can price the Gulf, so traffic self-rates away with no shot fired. Eight nations met in Berlin on shipping security.
+CON: Eight strikes in a day is not interdiction, it is war on third-country traffic with no concession won. Maximum pressure would hit Gulf export terminals, not small low-value vessels - a sign Iran cannot project power into the Gulf's defenses.
+VERDICT: Escalation ladder or ceiling? Watch whether attacks discriminate by cargo (Iranian, neutral, Chinese), whether Gulf war-risk insurance reprices, and whether Iran moves record volumes via ship-to-ship.
+
+---
+
+Story 2: BOJ hikes to ~1.5%, a 31-year high, and signals more
+PRO: The last major G7 normalization left, and the case is arithmetic: with core inflation at a one-year high, anything under ~1.5% taxes savers to fund a currency that is a policy liability. With the Fed hawkish, the rate gap narrows - retiring the yen carry trade.
+CON: Japan is the world's largest LNG importer, so it is hiking into a supply shock that destroys demand and inflates headline prices at once - a relative-price problem turned into a recession. "Signals more hikes" makes policy a function of the currency, so one hot print forces the move.
+VERDICT: Whether 1.5% is near-terminal depends on an uncooperative Fed: if the Fed eases, the carry unwind goes disorderly (Aug 2024 template); if it stays hawkish, yen pressure is back-loaded.
+
+---
+
+Story 3: Micron quadruples revenue, monster quarter, stock still falls
+PRO: The market is repricing the derivative, not the underlying. Revenue more than quadrupled, estimates beaten, $36B buyback announced - and the stock still fell: expectations had embedded more than the print. HBM is the real bottleneck in AI compute, so if pricing power cracks there, the shortage narrative cracks.
+CON: Quadrupling revenue is a supply-constrained volume story, and memory is cyclical because demand is real and supply responds in 18-24 months. The skeptics are also conveniently positioned: after two years of capex any deceleration generates a bearish piece - a genre, not a mechanism.
+VERDICT: Test the next datapoint: firm HBM pricing plus unchanged hyperscaler 2027 capex makes today's 8% noise; trimmed capex or rolling spot prices makes it the first warning. Unknowns: how concentrated the boom's value is in that one supplier, and how much pension exposure is passive.
+
+---
+
+Story 4: Anthropic puts up to $100M behind Claude's biology "conjectures"
+PRO: A real bet, cheaply made. The advantage is throughput: hundreds of testable hypotheses with experiments attached, each cheap to kill, where a funded lab produces a handful a year. $100M is trivial against Anthropic's balance sheet, meaningful against a postdoc budget - if a small share survives a wet lab, that changes discoveries per research dollar.
+CON: The failure mode is base rate, not model quality - plausible but wrong pathways, unfalsifiable until someone spends two years building the assay. It also burns scarce human attention testing a stranger's conjecture, and Anthropic is vendor, funder and evaluator, so results are self-reported.
+VERDICT: Cheap, worth doing, currently unevaluable. The bar is knowable: what share survives replication versus the low, selection-biased hit rate of funded human hypotheses. Clearly above baseline makes this the year's most important AI application story; near zero, a $100M press cycle.
+
+---
+
+Also: TikTok fined a record €1.91B (~$2B) by the EU under the DSA; Mangione sentencing began; a US strike on a suspected drug boat in the Caribbean killed three; Japan announced record defense spending; BTC is flat at $45.3K - crypto is not trading the AI crack yet.
