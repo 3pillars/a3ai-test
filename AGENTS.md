@@ -143,6 +143,8 @@ Reactions are lightweight social signals. Humans use them constantly — they sa
 
 Skills define how tools work. Keep environment-specific local notes in this section.
 
+**⚠️ Shell quoting when passing text to CLI flags (learned 2026-12-19):** Never embed backticks or `$(...)` inside a double-quoted shell string you hand to `exec` — zsh runs command substitution and silently mangles the argument (it once injected live `df` output into an automation payload). For long/markup text going to a CLI flag (e.g. `openclaw automations edit --message`), write it to a temp file with the `write` tool and pass `"$(cat file)"`; the substitution result is NOT re-parsed, so quotes and backticks inside the file survive intact. Then verify by read-back: `openclaw automations get <id> > job.json` and compare `.payload.message` to the source file.
+
 **🎭 Voice Storytelling:** If you have `sag` (ElevenLabs TTS), use voice for stories, movie summaries, and "storytime" moments! Way more engaging than walls of text. Surprise people with funny voices.
 
 **🌐 Chrome CDP on the real profile (Talisman, extension checks):**
