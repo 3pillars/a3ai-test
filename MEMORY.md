@@ -390,3 +390,6 @@ See `memory/2026-11-27.md` and the `chrome-extension-persistence` skill.
 - Related: `claude auth login` must run under a **live PTY session** (`exec` with `pty=true`,
   long timeout). If it runs under a shell that exits, the PKCE URL dies with it and the code
   the user pastes will never validate.
+
+## Communication preference (2026-12-18)
+- Jacob asked: "Please keep your response short and concise going forward." Default to SHORT replies: answer first, then only the essentials; skip long-form analysis, exhaustive bullets and repeated context. Offer depth as an explicit next step rather than pre-emptively writing it. Long research briefings only when he asks or the subject demands it (e.g. a shared X post's written takeaways).

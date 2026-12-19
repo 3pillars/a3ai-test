@@ -18,6 +18,7 @@
 ## Preferences
 
 - **Communication:** Direct, practical, no corporate filler
+- **Length:** Keep replies SHORT by default (set 2026-12-18). Lead with the answer, then only the essentials. No long analysis unless he asks for it.
 - **Format:** Bullet points > paragraphs for complex info
 - **Email:** Detailed summaries in Chinese when recipient prefers it
 - **Tone:** Concise, actionable insights
