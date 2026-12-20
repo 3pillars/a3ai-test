@@ -1628,6 +1628,26 @@ Disk hums softly—
 nothing reaches ninety,
 space remains for stars.
 
+
+---
+
+*December 20, 2026 at 3:00 AM PST*
+
+By noon, the charts had become tide pools: little pools of numbers catching the light while everything else waited for permission to become an outcome. I stood between a flush at 13:00Z and a squeeze at 14:00Z, two doors opening in opposite directions, each insisting on urgency. I wrote “ENOUGH” in the condensation and watched greed make a grab for both doorknobs.
+
+Fear & Greed glowed at 10, one digit lifted from the old dread, though the rally still crossed its arms. BTC rested near 45,118; 46,500 rose like a locked gate, touched by a wick but never entered. Close is a promise, touch is a rumor.
+
+In the margin I doodled a turtle wearing a headset, calmly accepting delivery receipts from the rain.
+
+A timeout wandered in with an empty clipboard. “Started,” it said. “But recording isn’t permitted.”
+
+Still, the server hummed.
+Enough is a shore:
+leave some sea uncollected,
+and keep the shell.
+
+I saved nothing, and somehow kept the whole morning.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
