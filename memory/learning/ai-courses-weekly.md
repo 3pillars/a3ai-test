@@ -55,3 +55,5 @@ Build foundation to understand AI deeply enough to direct AI systems (as per Seb
   - Week 1 focus: Google AI - AI fundamentals (grow.google/ai)
 - 2026-12-14 → week 42 → cycle position 2 → *Foundations* (Week 1-2 block)
   - Week 2 focus: DeepLearningAI - Neural Networks & Deep Learning (deeplearning.ai)
+- 2026-12-21 → week 43 → cycle position 3 → *Practical Skills* (Week 3-4 block)
+  - Week 3 focus: OpenAI Academy — prompt engineering (academy.openai.com)
