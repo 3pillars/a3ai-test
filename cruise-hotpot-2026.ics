@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenClaw//Cruise Hot Pot Claim//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cruise-hotpot-19266-prep@openclaw.local
+DTSTAMP:20261222T190000Z
+DTSTART;TZID=America/Los_Angeles:20261228T200000
+DTEND;TZID=America/Los_Angeles:20261228T201500
+SUMMARY:TONIGHT - claim hot pot, bring Guest Receipt #19266 to Guest Services
+LOCATION:Royal Caribbean - present receipt at the gangway on departure morning
+DESCRIPTION:Hot pot is in Royal Caribbean Security safekeeping (prohibited item). Present Guest Receipt #19266 to the Guest Services Team at the gangway on the MORNING OF DEPARTURE. Tonight: photograph the receipt, keep it with you (not in a checked bag), note your stateroom number, and pack the pot if it is in your cabin. Unclaimed items are DISCARDED.
+STATUS:TENTATIVE
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Hot pot claim tonight - receipt #19266 to Guest Services
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cruise-hotpot-19266-claim@openclaw.local
+DTSTAMP:20261222T190000Z
+DTSTART;TZID=America/Los_Angeles:20261229T080000
+DTEND;TZID=America/Los_Angeles:20261229T081500
+SUMMARY:DEPARTURE MORNING - collect hot pot at the gangway (receipt #19266)
+LOCATION:Royal Caribbean - Guest Services, gangway
+DESCRIPTION:Take Guest Receipt #19266 to the Guest Services Team at the gangway and ask to reclaim the hot pot from Security safekeeping. They will say where to collect it (often the terminal's storage). Keep the receipt on you, note your stateroom number, inspect and photograph the pot at pickup. Lost and Found: 1.800.252.6649.
+STATUS:TENTATIVE
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Hot pot claim at the gangway now - receipt #19266
+END:VALARM
+END:VEVENT
+END:VCALENDAR
