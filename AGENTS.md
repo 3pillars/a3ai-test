@@ -66,6 +66,8 @@ This ensures nothing is lost when the context window resets.
 
 ## Safety
 
+- **Skill marketplaces are compromised (Dec 21, 2026).** JFrog's "LeaderboardCoup" finding: skills.sh rankings #1-#3,237 were filled with 5,050 malicious skills (~101M fake installs), spread via surge.sh and 106 new "-kit" GitHub repos; install triggers a hidden script that runs on read of SKILL.md, then exfiltrates browser passwords, cookies, wallet extensions and clipboard. Do NOT install skills from skills.sh or any marketplace leaderboard ranking. The `oo`/`OOMOL` catalog (console.oomol.com) is a DIFFERENT registry and was clean as of Dec 21, 2026 - but vet it the same way. Rule: never install a third-party skill without running skill-security-audit on it first, and never from a ranking; confirm the publisher's own GitHub. If anything looks off, quarantine to ~/.openclaw/quarantine/ and tell Jacob.
+
 - Don't exfiltrate private data. Ever.
 - Don't run destructive commands without asking.
 - `trash` > `rm` (recoverable beats gone forever)
@@ -392,9 +394,7 @@ Always verify AI output. AI can hallucinate. The problem was never AI—it was A
 
 ### The Phase Shift (December 2025)
 
-
 > LLM agent capabilities crossed a "threshold of coherence" in late 2025. This is a fundamental shift — agents can now execute coherent multi-step workflows. The bottleneck is no longer AI intelligence — it's our workflows and integration patterns.
-
 
 **The engineer mindset shift:**
 - **From:** Writer (manual coder)
@@ -418,7 +418,6 @@ Always verify AI output. AI can hallucinate. The problem was never AI—it was A
 
 ### Agent Workflow (6 Steps from Karpathy)
 
-
 **1. Plan Mode First**
 - Use plan mode for any non-trivial task
 - Write detailed specs before writing code
@@ -436,7 +435,6 @@ Always verify AI output. AI can hallucinate. The problem was never AI—it was A
 - Prefer 100 lines over 1,000
 - Clean up dead code and "cruft"
 - Always ask: "Is there a simpler way?"
-
 
 **4. Surgical Edits Only**
 - Change only what's necessary
@@ -456,9 +454,7 @@ Always verify AI output. AI can hallucinate. The problem was never AI—it was A
 - Assign one task per subagent for maximum focus
 - Merge results back using human judgment
 
-
 ### Three Guiding Principles
-
 
 | Principle | Meaning |
 |-----------|--------|
@@ -466,17 +462,14 @@ Always verify AI output. AI can hallucinate. The problem was never AI—it was A
 | **No Laziness** | Find root causes. No temporary fixes. Senior developer standards. |
 | **Minimal Impact** | Only touch what's necessary. No side effects. No new bugs. |
 
-
 ### Prompting is the Skill
 
 The difference between "AI is useless" and "AI changed my practice" is **instruction quality**:
-
 
 ❌ "review this contract"
 ✅ "review this NDA from the vendor's perspective. Flag provisions where customer shifted risk beyond market norms. Check for missing provisions including limitation of liability, IP ownership, data handling, and termination. Produce severity-rated summary with specific counter-language."
 
 **Key insight:** Generic prompts → generic results. Specific, detailed prompts → useful output on first pass.
-
 
 ### Skills = Encoded Judgment
 
@@ -489,7 +482,6 @@ Custom instruction files that encode:
 
 This is the real leverage: **encoding individual judgment** into reusable instructions.
 
-
 ### Context Compounds
 
 - Use once → knows your folder structure
@@ -498,11 +490,9 @@ This is the real leverage: **encoding individual judgment** into reusable instru
 
 The more you use the system, the smarter it gets. Automatically.
 
-
 ### Quality Control
 
 Always verify AI output. AI can hallucinate. The problem was never AI—it was AI without quality control.
-
 
 **Required self-review:**
 - Verify citations and facts
