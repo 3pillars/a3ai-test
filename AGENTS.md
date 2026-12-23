@@ -143,6 +143,9 @@ Reactions are lightweight social signals. Humans use them constantly — they sa
 
 ### Local notes
 
+- **Code mode has no `tools.` namespace (learned 2026-12-23).** Tool globals are DIRECT: `exec`, `web_fetch`, `read`, `write`, `message`, `browser`, etc. Writing `tools.exec(...)` throws `ReferenceError: tools is not defined` and the whole tool call fails with a bare 'Exec failed'. Use the global directly. A cron agent that wrote `tools.*` killed its run for no other reason.
+
+
 Skills define how tools work. Keep environment-specific local notes in this section.
 
 **⚠️ Shell quoting when passing text to CLI flags (learned 2026-12-19):** Never embed backticks or `$(...)` inside a double-quoted shell string you hand to `exec` — zsh runs command substitution and silently mangles the argument (it once injected live `df` output into an automation payload). For long/markup text going to a CLI flag (e.g. `openclaw automations edit --message`), write it to a temp file with the `write` tool and pass `"$(cat file)"`; the substitution result is NOT re-parsed, so quotes and backticks inside the file survive intact. Then verify by read-back: `openclaw automations get <id> > job.json` and compare `.payload.message` to the source file.
