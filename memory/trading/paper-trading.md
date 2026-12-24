@@ -6,7 +6,7 @@
 - **Total P&L:** -$10.00
 - **P&L %:** -1.00%
 - **Trades:** 1 (0 wins, 1 stopped out)
-- **Last Updated:** 2026-12-23
+- **Last Updated:** 2026-12-24
 
 ## Thesis
 Macro thesis based on Professor Jiang's interview:
@@ -18,6 +18,15 @@ Macro thesis based on Professor Jiang's interview:
 
 ## Open Positions
 *None yet*
+
+## Pending Orders
+
+| # | Date | Symbol | Direction | Entry Zone | Stop | Target 1 | Target 2 | Size | Risk | Status |
+|---|------|--------|-----------|------------|------|----------|----------|------|------|--------|
+| 1 | 2026-12-24 | BTC-USD | Long (limit) | $48,500-48,800 | $47,900 | $50,437 | $51,134 | $325 notional (0.00668 BTC) | $5.00 = 0.50% of equity | ARMED, not filled |
+
+**Order #1 logic:** Buy the retest of the post-close EMA20 (~$48,640) + Dec 23 high ($48,085) shelf after a +5.25% day. Stop under the Dec 22 breakout close ($47,976). R:R 2.4:1 to T1, 3.3:1 to T2. Half size because funding is capped and OI is +4.27%.
+**Cancel if:** the 00:00Z close prints below $47,976 (breakout base failed) or BTC breaks $51,134 first (missed the retest = accept it).
 
 ## Trade History
 
@@ -45,6 +54,7 @@ Macro thesis based on Professor Jiang's interview:
 3. One-sentence reason for every trade
 4. Paper trade first (minimum 10 trades before going live)
 5. Journal every trade
+6. **RULES v2 (2026-12-24):** (a) never enter at a signal-bar close already >+3% on the day - mark the level and wait for a retest; (b) minimum **R:R 2:1** to the first objective - if the stop must sit >2% away, the first objective must be >4% away or skip; (c) if a target is inside 1R, take a partial there and move the stop to breakeven
 
 ## Journal
 *Trades will be logged here with entry rationale*
@@ -56,3 +66,10 @@ Macro thesis based on Professor Jiang's interview:
 - **Size:** $311.50 notional (0.006492 BTC) = $10.00 risk = 1% of equity
 - **Exit:** Stopped out $46,435 on Dec 23 (day low $46,073.10). P&L **-$10.00 (-1.00%)**
 - **Lesson:** The seatbelt worked exactly as designed. Missing a leg cost 0%; taking the trade with a 1% stop cost 1%. The target sequence (48,624 / 49,500) printed BEFORE the entry bar, so the entry-bar trade never had room — next time, consider a retest entry or a partial at the first target rather than a full-size signal-bar fill.
+
+### 2026-12-24 — No fill. Pending Order #1 armed (BTC-USD Long limit $48,500-48,800)
+- **Context:** BTC closed the Dec 24 UTC day so far at ~$49,457 (+5.25%), breaking the 4-day lower-high chain (high $49,873.86 vs Dec 22's $49,500) and closing above EMA20 ($48,414) for the first time in weeks. The Dec 22 signal bar (47,976.41) is now +3.95% in the money.
+- **Why no fill:** the move already happened. A market entry at 49,457 offers only ~1.1:1 to $50,437 with the stop under EMA20 — under Rules v2 that fails the 2:1 test. The retest does.
+- **Order:** LIMIT $48,500-48,800, SL $47,900, T1 $50,437 (Dec 10 high), T2 $51,134 (Dec 9 high). $325 notional (0.00668 BTC) = $5.00 risk = 0.5% of equity (half size: funding capped at +0.0001, OI +4.27%). R:R 2.4:1 / 3.3:1. At T1 take half off, stop to breakeven, runner to T2.
+- **Cancel if:** the 00:00Z close prints below $47,976 (breakout base failed).
+- **Honest scoreboard:** the Dec 22 signal was RIGHT (+3.95% so far); trade #1 still stands at -$10. The flaw was R:R 0.42:1 (target 48,624 was +1.35% from entry with a -3.21% stop), not the seatbelt. Counterfactual had the stop not been hit: +$9.61 (+0.96% of equity) at today's high.

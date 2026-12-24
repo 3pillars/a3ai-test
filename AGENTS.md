@@ -592,3 +592,7 @@ Models like DeepSeek R1 generate "thinking" tokens you pay for but don't see.
 > "OpenClaw is not expensive. Default settings are expensive."
 > The platform is designed for flexibility, not cost optimization.
 > Take control: tier models, use local, optimize heartbeats.
+
+### Memory file writes are append-only (learned 2026-12-24)
+- Never call write() on memory/YYYY-MM-DD.md — another cron may own that file (mindset/BTC context job writes it at 08:03 PT). A full write() silently clobbers it and the original text is unrecoverable (not in git, not in session transcripts, not in cold archives).
+- Correct pattern: read the file first, then append with exec (cat >> with a heredoc) or use edit() to add your section at the end.
