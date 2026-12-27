@@ -2,11 +2,11 @@
 
 ## Account Summary
 - **Starting Capital:** $1,000.00
-- **Current Equity:** $994.00 (mark-to-market, 1 position open)
-- **Realized P&L:** -$10.00 | **Unrealized:** +$4.00 | **Total P&L:** -$6.00
-- **P&L %:** -0.60%
+- **Current Equity:** $997.87 (mark-to-market, 1 position open)
+- **Realized P&L:** -$10.00 | **Unrealized:** +$7.87 | **Total P&L:** -$2.13
+- **P&L %:** -0.21%
 - **Trades:** 2 (0 wins, 1 stopped out, 1 open)
-- **Last Updated:** 2026-12-26
+- **Last Updated:** 2026-12-27
 
 ## Thesis
 Macro thesis based on Professor Jiang's interview:
@@ -20,9 +20,11 @@ Macro thesis based on Professor Jiang's interview:
 
 | # | Opened | Symbol | Direction | Entry | Size | Stop | T1 | T2 | Risk | Unrealized | Status |
 |---|--------|--------|-----------|-------|------|------|----|----|------|------------|--------|
-| 2 | 2026-12-26 | BTC-USD | Long | $48,740 (worst-case fill inside the $48,500-48,740 zone; Coinbase low $48,619.65 traded the zone) | 0.006669 BTC ($325 notional) | $47,900 | $50,437 | $51,134 | $5.60 = 0.56% of equity | +$4.00 (+0.40%) @ $49,339.45 | OPEN - T1 not hit (day high $50,105.52) |
+| 2 | 2026-12-26 | BTC-USD | Long | $48,740 (worst-case fill inside the $48,500-48,740 zone; Coinbase low $48,619.65 traded the zone) | 0.006669 BTC ($325 notional) | $47,900 | $50,437 | $51,134 | $5.60 = 0.56% of equity | +$7.87 (+0.79%) @ $49,919.74 = 1.40R | OPEN - T1 still not hit (Dec 27 high $50,185.00; Kraken 24h high $50,162.30) |
 
 **Position #2 management:** at T1 $50,437 take half off (~$5.66), move stop to breakeven $48,740, runner to T2 $51,134. Stop $47,900 sits under the Dec 22 body base / Dec 23 shelf. Exit early if a 00:00Z close prints below $48,085 (higher-low chain broken), regardless of the stop.
+
+**Status 2026-12-27 16:00Z:** mark $49,919.74 = +$7.87 (+0.79%) = 1.40R. T1 $50,437 is +1.04% away; T2 $51,134 +2.43%; hard stop $47,900 -4.05%. No partial taken, no add, no new order. Price is +0.62% above today's Coinbase VWAP ($49,612.97). Dec 27 UTC day: O 49,303.85 H 50,185.00 L 49,100.04 C 49,919.74 (+1.25%) on 0.58x 5d avg pace volume (7,032 vs 12,143). Range contracting: higher low (49,100 > 48,619) but LOWER high (50,185 < 50,681) = a coil, not a breakout.
 
 ## Pending Orders
 
@@ -99,3 +101,14 @@ Macro thesis based on Professor Jiang's interview:
 - **Macro risk:** Fed minutes dominate the holiday-shortened week (AP); "persistent inflation keeps Fed on track for further rate HIKES in 2027" (Anadolu); Fed expected to RAISE in Jan and Mar; Trump-Fed confrontation in 2027 (The Hill); CME firms must fund weekend trades by New Year's Eve (CryptoSlate) = year-end liquidity tightening.
 - **Plan:** T1 $50,437 → take half, stop to breakeven $48,740, runner to T2 $51,134. Hard stop $47,900. Exit early on a 00:00Z close below $48,085. NO new order, no add, no chase.
 - **Equity:** $990.00 realized → **$994.00 mark-to-market**. Total -$6.00 = -0.60%.
+
+### 2026-12-27 — Trade #2 still open. +$7.87 (1.40R). T1 NOT hit. NO new order.
+- **Mark:** $49,919.74 = **+$7.87 (+0.79% of equity) = 1.40R** (risk was $5.60). Equity $990.00 realized -> **$997.87** mark-to-market; total **-$2.13 = -0.21%**.
+- **T1 $50,437 NOT hit:** Dec 27 high $50,185.00 (Coinbase), Kraken 24h high $50,162.30. T1 is +1.04% away; T2 $51,134 +2.43%; hard stop $47,900 -4.05%. No partial taken, no add, no chase.
+- **Day (Dec 27 UTC, 16h/24h elapsed):** O 49,303.85 H 50,185.00 L 49,100.04 C 49,919.74 = **+1.25%**. Vol 4,688 -> pace 7,032 = **0.58x 5d avg** (12,143); yesterday finished at 0.45x. Thin but not dead. Price **+0.62% above today's VWAP $49,612.97**.
+- **Structure:** higher low (49,100.04 > 48,619.65) but a LOWER high (50,185.00 < 50,681.33). Range contracting inside 48,619-50,681 = **a coil, not a breakout**. Third consecutive rejection of the 50.1-50.7 ceiling. The 13:00Z hour was the day's volume (1,093 BTC, 23%) and it washed out to 49,242 then closed back at 49,811 — the dip got bought hard.
+- **Positioning:** OKX funding +0.0000216 (00:00Z) -> +0.0000349 (08:00Z) -> **-0.0000299 (16:00Z)** = the first negative 16:00Z print since Dec 25 (shorts leaning in into the close). Magnitude trivial. OI 35,279 BTC vs 35,202 = **+0.22%** with price +1.25% = flat leverage + spot/short-covering, **no fresh longs stacking**. Healthy.
+- **Macro (the week ahead):** (1) **Fed minutes from the Dec 9 meeting due this week** — the main event; (2) **Jan 27 FOMC hike odds ~85%** (Fed at 4.00-4.25% after the Dec 9 +25bp, Nov PCE 3.8% headline / 3.4% core, 68 months above 2%); (3) **China PMI + Trump's chip-act signing deadline (Dec 31)**. NOTE: the Dec 26 "Fed raises rates" headlines are RECAPS of the Dec 9 hike, not a new decision — do not misread them as fresh shock.
+- **Flows:** Grayscale BTC ETFs traded at **premiums above 2%** on Christmas Eve (creation squeeze = real demand); M2 hit a record $23.6T. Bear-leaning: Burniske's "late-2022 comparison" (the FTX bottom), "hidden volatility warning under the holiday calm", "first back-to-back losing years" (Dec MTD -16.16%, YTD -42.95%; BTC needs a $87,509 NYE close just to finish 2026 flat).
+- **Plan (UNCHANGED):** T1 $50,437 -> half off (~$5.66), stop to breakeven $48,740, runner to T2 $51,134. Hard stop $47,900. Early exit on a 00:00Z close below $48,085 (that close lands 4pm PT today). No new order, no add, no widening.
+- **ENOUGH check:** at T1 the trade stops costing money and becomes a free runner. The greedy move is to raise the target because "it should hit 50K anyway" — that is how a defined exit becomes a moving target. The coil + 0.58x volume + Fed minutes + a 0.56% risk load is exactly the setup where the seatbelt earns its keep. Plan changes only if 48,085 breaks on a close or 50,437 prints.
