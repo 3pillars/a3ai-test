@@ -57,3 +57,5 @@ Build foundation to understand AI deeply enough to direct AI systems (as per Seb
   - Week 2 focus: DeepLearningAI - Neural Networks & Deep Learning (deeplearning.ai)
 - 2026-12-21 → week 43 → cycle position 3 → *Practical Skills* (Week 3-4 block)
   - Week 3 focus: OpenAI Academy — prompt engineering (academy.openai.com)
+- 2026-12-28 → week 44 → cycle position 4 → *Practical Skills* (Week 3-4 block)
+  - Week 4 focus: Hugging Face - Transformers (huggingface.co/learn)

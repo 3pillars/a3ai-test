@@ -2,11 +2,11 @@
 
 ## Account Summary
 - **Starting Capital:** $1,000.00
-- **Current Equity:** $997.87 (mark-to-market, 1 position open)
-- **Realized P&L:** -$10.00 | **Unrealized:** +$7.87 | **Total P&L:** -$2.13
-- **P&L %:** -0.21%
-- **Trades:** 2 (0 wins, 1 stopped out, 1 open)
-- **Last Updated:** 2026-12-27
+- **Current Equity:** $984.40 (FLAT - 0 open positions)
+- **Realized P&L:** -$15.60 | **Unrealized:** $0.00 | **Total P&L:** -$15.60
+- **P&L %:** -1.56%
+- **Trades:** 2 (0 wins, 2 stopped out, 0 open)
+- **Last Updated:** 2026-12-28
 
 ## Thesis
 Macro thesis based on Professor Jiang's interview:
@@ -20,17 +20,17 @@ Macro thesis based on Professor Jiang's interview:
 
 | # | Opened | Symbol | Direction | Entry | Size | Stop | T1 | T2 | Risk | Unrealized | Status |
 |---|--------|--------|-----------|-------|------|------|----|----|------|------------|--------|
-| 2 | 2026-12-26 | BTC-USD | Long | $48,740 (worst-case fill inside the $48,500-48,740 zone; Coinbase low $48,619.65 traded the zone) | 0.006669 BTC ($325 notional) | $47,900 | $50,437 | $51,134 | $5.60 = 0.56% of equity | +$7.87 (+0.79%) @ $49,919.74 = 1.40R | OPEN - T1 still not hit (Dec 27 high $50,185.00; Kraken 24h high $50,162.30) |
+| 2 | 2026-12-26 | BTC-USD | Long | $48,740 (worst-case fill inside the $48,500-48,740 zone; Coinbase low $48,619.65 traded the zone) | 0.006669 BTC ($325 notional) | $47,900 | $50,437 | $51,134 | $5.60 = 0.56% of equity | CLOSED 2026-12-28 - STOPPED OUT at $47,900 (see Trade History) |
 
 **Position #2 management:** at T1 $50,437 take half off (~$5.66), move stop to breakeven $48,740, runner to T2 $51,134. Stop $47,900 sits under the Dec 22 body base / Dec 23 shelf. Exit early if a 00:00Z close prints below $48,085 (higher-low chain broken), regardless of the stop.
 
-**Status 2026-12-27 16:00Z:** mark $49,919.74 = +$7.87 (+0.79%) = 1.40R. T1 $50,437 is +1.04% away; T2 $51,134 +2.43%; hard stop $47,900 -4.05%. No partial taken, no add, no new order. Price is +0.62% above today's Coinbase VWAP ($49,612.97). Dec 27 UTC day: O 49,303.85 H 50,185.00 L 49,100.04 C 49,919.74 (+1.25%) on 0.58x 5d avg pace volume (7,032 vs 12,143). Range contracting: higher low (49,100 > 48,619) but LOWER high (50,185 < 50,681) = a coil, not a breakout.
+**Status 2026-12-28 16:06Z:** Trade #2 is CLOSED - the hard stop $47,900 was hit in the 07:00Z hour (day low $47,646.46) as the US strike on Cuba flushed risk assets. Exit at the stop = $47,900, P&L -$5.60. Equity $984.40, total -$15.60 (-1.56%). The account is FLAT. RE-ARM RULE: no new long until a daily close back above EMA20 $48,710.71 AND a retest that holds 48,500; then buy the 48,500-48,740 zone with the stop under the 47,646 low (e.g. 47,500 -> $8.27 risk = 0.84% of equity, R:R 2.19:1 to T1 / 3.27:1 to T2).
 
 ## Pending Orders
 
 | # | Date | Symbol | Direction | Entry Zone | Stop | Target 1 | Target 2 | Size | Risk | Status |
 |---|------|--------|-----------|------------|------|----------|----------|------|------|--------|
-| 1 | 2026-12-24 | BTC-USD | Long (limit) | $48,500-48,740 (tightened 12-25) | $47,900 | $50,437 | $51,134 | $325 notional (0.00668 BTC) | $5.00 = 0.50% of equity | FILLED 2026-12-26 (see Position #2) |
+| 1 | 2026-12-24 | BTC-USD | Long (limit) | $48,500-48,740 (tightened 12-25) | $47,900 | $50,437 | $51,134 | $325 notional (0.00668 BTC) | $5.00 = 0.50% of equity | FILLED 2026-12-26 -> STOPPED OUT 2026-12-28 @ $47,900 (see Trade History) |
 
 **Order #1 logic:** Buy the retest of the post-close EMA20 (~$48,640) + Dec 23 high ($48,085) shelf after a +5.25% day. Stop under the Dec 22 breakout close ($47,976). R:R 2.4:1 to T1, 3.3:1 to T2. Half size because funding is capped and OI is +4.27%.
 **Cancel if:** the 00:00Z close prints below $48,085 (tightened 12-25 from $47,976 - loss of the higher-low chain) or BTC breaks $51,134 first (missed the retest = accept it).
@@ -40,6 +40,7 @@ Macro thesis based on Professor Jiang's interview:
 | Date | Symbol | Direction | Entry Price | Exit Price | Qty | P&L | Notes |
 |------|--------|-----------|-------------|------------|-----|-----|-------|
 | 2026-12-22 → 23 | BTC-USD | Long | $47,976.41 | $46,435.00 | 0.006492 | -$10.00 | Volume-backed close > $47.6K trigger FIRED on the Dec 22 UTC close (1.53x 5d avg volume). SL $46,435 (prior lower-high shelf), TP $48,624 (EMA20). Stopped out Dec 23 when the day low $46,073 undercut the shelf. Risk was $10.00 = exactly 1% of equity. Notional $311.50. Reason: "Volume-backed close above $47.6K with 1.3x volume = long trigger." |
+| 2026-12-26 → 28 | BTC-USD | Long | $48,740 | $47,900 (stop) | 0.006669 | -$5.60 | Pending Order #1 filled 2026-12-26 at the worst-case zone top ($48,740) after the Dec 26 low $48,619.65 traded the $48,500-48,740 zone. Stopped out 2026-12-28 07:00Z when the US strike on Cuba flushed BTC to $47,646.46, breaking the $48,085 shelf. Risk $5.60 = 0.56% of equity. R:R 2.02:1 to T1 / 2.85:1 to T2 (Rules v2(b) satisfied). Peak +$7.87 (1.40R) at the Dec 27 close; T1 $50,437 never hit (Dec 27 high $50,352.34 = $84.66 short). Reason: "Buy the retest of the post-close EMA20 + the Dec 23 high shelf." Lesson: bank the gain at 1.4R -> RULES v2(d). |
 
 ## Pending Watchlist
 
@@ -62,6 +63,7 @@ Macro thesis based on Professor Jiang's interview:
 4. Paper trade first (minimum 10 trades before going live)
 5. Journal every trade
 6. **RULES v2 (2026-12-24):** (a) never enter at a signal-bar close already >+3% on the day - mark the level and wait for a retest; (b) minimum **R:R 2:1** to the first objective - if the stop must sit >2% away, the first objective must be >4% away or skip; (c) if a target is inside 1R, take a partial there and move the stop to breakeven
+7. **RULES v2(d) (2026-12-28, prospective):** once a position reaches **>= 1.4R** and the first target has NOT printed, move the stop to **breakeven (entry)**. Past 1.4R the trade must stop costing money; the marginal odds of the full target are worth less than a banked 1.4R. (Added after Trade #2 gave back 1.40R -> -1.00R; it does not rewrite that trade, it applies to the next entry.)
 
 ## Journal
 *Trades will be logged here with entry rationale*
@@ -112,3 +114,14 @@ Macro thesis based on Professor Jiang's interview:
 - **Flows:** Grayscale BTC ETFs traded at **premiums above 2%** on Christmas Eve (creation squeeze = real demand); M2 hit a record $23.6T. Bear-leaning: Burniske's "late-2022 comparison" (the FTX bottom), "hidden volatility warning under the holiday calm", "first back-to-back losing years" (Dec MTD -16.16%, YTD -42.95%; BTC needs a $87,509 NYE close just to finish 2026 flat).
 - **Plan (UNCHANGED):** T1 $50,437 -> half off (~$5.66), stop to breakeven $48,740, runner to T2 $51,134. Hard stop $47,900. Early exit on a 00:00Z close below $48,085 (that close lands 4pm PT today). No new order, no add, no widening.
 - **ENOUGH check:** at T1 the trade stops costing money and becomes a free runner. The greedy move is to raise the target because "it should hit 50K anyway" — that is how a defined exit becomes a moving target. The coil + 0.58x volume + Fed minutes + a 0.56% risk load is exactly the setup where the seatbelt earns its keep. Plan changes only if 48,085 breaks on a close or 50,437 prints.
+
+### 2026-12-28 — TRADE #2 STOPPED OUT at $47,900. -$5.60. Account FLAT. Total -1.56%.
+- **Exit:** the hard stop **$47,900** was hit in the 07:00Z hour (day low $47,646.46) as the **US military strike on Cuba** drove a risk-off flush. Exit at the stop = $47,900. P&L **-$5.60** (840 x 0.006669) = 0.56% of equity.
+- **The swing:** the trade was **+$7.87 (1.40R)** at the Dec 27 close ($49,919.74) and ended at **-1.00R**. Give-back $13.47. T1 $50,437 never hit - the Dec 27 high was **$50,352.34, $84.66 short** (3rd near-miss: Dec 25 high 50,681 printed clean through T1).
+- **Why the loss was small:** the seatbelt. Rules v2(b) was satisfied (2.02R / 2.85R), so the stop sat at a logical place ($47,900, under the Dec 22 body base / Dec 23 shelf) rather than a tight arbitrary level, and the size was 0.56% of equity. A 1%-risk version of the same trade would have cost $10.
+- **Why the loss was avoidable:** there was no partial rule at 1.4R. Rules v2(c) only forced a partial + breakeven when a target sat inside 1R; T1 was at 2.02R, so the plan was all-or-nothing. A breakeven stop at 1.4R would have turned -$5.60 into $0 and the account into -1.00% instead of -1.56%.
+- **RULES v2(d) added (prospective):** at **>= 1.4R** with T1 not hit, move the stop to **breakeven**. Post-hoc learning from a losing trade - it does not rewrite trade #2, it applies from the next entry forward. This is the "capture ENOUGH" rule in mechanical form: past 1.4R the trade can no longer cost money.
+- **Market context:** Dec 27 was a near-miss (high 50,352.34, -0.11% on the day, 0.73x volume). Dec 28 broke the coil **down**: -1.61% on the FIRST volume-backed down day of the week (pace 1.13x vs the 5 closed days' average; Dec 25 0.86x, Dec 26 0.45x, Dec 27 0.73x), low 47,646.46, price below EMA20 48,710.71 (-0.53%), RSI 45.4. Both structure axes broken (lower low 47,646 < 48,890). ETH -3.82% vs BTC -3.03% = 10th straight session of alt underperformance. F&G 13 (Extreme Fear). Global 24h volume $53.4B (up from $33.0B) = real liquidity in the flush.
+- **Positioning:** OKX OI 34,633 BTC (-1.83% d/d) with price -1.61% = **longs flushing, not shorts stacking**. Funding back to +0.0000291 (tiny, 3.2%/yr). Dec MTD -18.62%, YTD -44.63% (base = Dec 31 2025 close $87,497.94).
+- **Risk notes:** (1) **Coinbase was hacked on Christmas Day** (~$85-86M via a deposit-processing bug, confirmed Mon Dec 28) - our price venue. Paper trading unaffected, but it matters for any live-execution plan and for trusting one venue's data. (2) **Fed minutes from the Dec 9 meeting due this week**; Jan 27 hike odds ~85%; gold slid >1% on a strong dollar (Reuters). (3) Further Cuba escalation = unresolved event risk.
+- **Plan: FLAT, no new order.** Re-arm a long only on a daily close back above EMA20 $48,710 AND a retest that holds 48,500; then buy 48,500-48,740 with the stop under the 47,646 low (e.g. 47,500 -> risk $8.27 = 0.84% of equity, R:R 2.19:1 to T1 / 3.27:1 to T2). If the flush continues below 47,646, the Dec 22 base (46,850-47,976) is the next shelf. No short (long-only account; F&G 13 is fuel, not a short signal).
