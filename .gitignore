@@ -12,3 +12,6 @@ sub/nested_big
 
 # Node compile cache (transient, regenerated each run)
 .openclaw/tmp/
+
+# Transient scratch files from cron jobs (regenerated each run)
+tmp/
